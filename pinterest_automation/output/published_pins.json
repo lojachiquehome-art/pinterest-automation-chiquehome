@@ -34742,5 +34742,60 @@
       },
       "id": "930134129319977245"
     }
+  },
+  {
+    "row_id": 20029,
+    "pinterest_id": "930134129319977283",
+    "url": "https://www.pinterest.com/pin/930134129319977283/",
+    "title": "Guirlanda dourada com minilanterna de Natal",
+    "published_at": "2026-11-29T15:41:17.506Z",
+    "pin": {
+      "is_product": false,
+      "has_been_promoted": false,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/e4/07/8e/e4078e9cf56d7477b355d2d746a9db61.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/e4/07/8e/e4078e9cf56d7477b355d2d746a9db61.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/e4/07/8e/e4078e9cf56d7477b355d2d746a9db61.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/e4/07/8e/e4078e9cf56d7477b355d2d746a9db61.jpg"
+          }
+        }
+      },
+      "created_at": "2026-11-29T15:41:17",
+      "description": "A guirlanda dourada com minilanterna acrescenta brilho à decoração natalina. Conheça o modelo de 30 cm e inspire-se para criar um cantinho de boas-vindas. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Natal #DecoracaoDeNatal #Brasil",
+      "id": "930134129319977283",
+      "is_owner": true,
+      "is_removable": false,
+      "product_tags": [],
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "dominant_color": null,
+      "creative_type": "REGULAR",
+      "alt_text": "Guirlanda dourada com minilanterna de Natal. Fotografia oficial da Chique Home.",
+      "pin_metrics": null,
+      "title": "Guirlanda dourada com minilanterna de Natal",
+      "board_id": "930134197981214286",
+      "board_section_id": null,
+      "is_standard": true,
+      "link": "https://chiquehome.com.br/products/guirlanda-de-natal-dourada-para-porta-com-mini-luminaria-30cm?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_11_23&utm_content=pin_20029",
+      "parent_pin_id": null
+    }
   }
 ]
