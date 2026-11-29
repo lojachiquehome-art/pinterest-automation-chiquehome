@@ -34137,5 +34137,60 @@
       },
       "board_id": "930134197981214279"
     }
+  },
+  {
+    "row_id": 20018,
+    "pinterest_id": "930134129319976866",
+    "url": "https://www.pinterest.com/pin/930134129319976866/",
+    "title": "Jogo americano de Natal para uma mesa especial",
+    "published_at": "2026-11-29T15:30:06.036Z",
+    "pin": {
+      "pin_metrics": null,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/cb/d7/bc/cbd7bcba66831dc24fc89ae1ad4a1a4c.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/cb/d7/bc/cbd7bcba66831dc24fc89ae1ad4a1a4c.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/cb/d7/bc/cbd7bcba66831dc24fc89ae1ad4a1a4c.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/cb/d7/bc/cbd7bcba66831dc24fc89ae1ad4a1a4c.jpg"
+          }
+        }
+      },
+      "is_standard": true,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "dominant_color": null,
+      "board_section_id": null,
+      "product_tags": [],
+      "description": "O jogo americano de Natal ajuda a compor cada lugar à mesa. Inspire-se na combinação com louças e detalhes natalinos para receber as pessoas queridas. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Natal #MesaPosta #Brasil",
+      "link": "https://chiquehome.com.br/products/jogo-americano-para-natal-retangular-decoracao-de-mesa-natalina?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_11_23&utm_content=pin_20018",
+      "board_id": "930134197981214279",
+      "has_been_promoted": false,
+      "is_owner": true,
+      "created_at": "2026-11-29T15:30:05",
+      "id": "930134129319976866",
+      "is_product": false,
+      "alt_text": "Jogo americano de Natal para uma mesa especial. Ambiente com a frase: Prepare a mesa para celebrar.",
+      "title": "Jogo americano de Natal para uma mesa especial",
+      "parent_pin_id": null,
+      "is_removable": false,
+      "creative_type": "REGULAR"
+    }
   }
 ]
