@@ -34687,5 +34687,60 @@
       },
       "is_standard": true
     }
+  },
+  {
+    "row_id": 20028,
+    "pinterest_id": "930134129319977245",
+    "url": "https://www.pinterest.com/pin/930134129319977245/",
+    "title": "Toalha de mesa de Natal com estampa de folhas",
+    "published_at": "2026-11-29T15:40:16.521Z",
+    "pin": {
+      "has_been_promoted": false,
+      "pin_metrics": null,
+      "is_standard": true,
+      "creative_type": "REGULAR",
+      "is_owner": true,
+      "product_tags": [],
+      "board_id": "930134197981214286",
+      "dominant_color": null,
+      "is_removable": false,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "title": "Toalha de mesa de Natal com estampa de folhas",
+      "is_product": false,
+      "created_at": "2026-11-29T15:40:16",
+      "alt_text": "Toalha de mesa de Natal com estampa de folhas. Ambiente com a frase: Receba com o carinho do Natal.",
+      "parent_pin_id": null,
+      "board_section_id": null,
+      "link": "https://chiquehome.com.br/products/toalha-de-mesa-para-natal-retangular-impermeavel-folhas?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_11_23&utm_content=pin_20028",
+      "description": "A toalha de mesa de Natal com estampa de folhas inspira uma composição acolhedora para receber. Complete a mesa com suas louças e detalhes natalinos favoritos. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Natal #DecoracaoDeNatal #Brasil",
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/67/b6/78/67b678052c3c8410208ff7e0ed68ff69.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/67/b6/78/67b678052c3c8410208ff7e0ed68ff69.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/67/b6/78/67b678052c3c8410208ff7e0ed68ff69.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/67/b6/78/67b678052c3c8410208ff7e0ed68ff69.jpg"
+          }
+        }
+      },
+      "id": "930134129319977245"
+    }
   }
 ]
