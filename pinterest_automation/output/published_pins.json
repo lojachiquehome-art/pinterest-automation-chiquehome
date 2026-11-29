@@ -34632,5 +34632,60 @@
         "username": "chiquehome"
       }
     }
+  },
+  {
+    "row_id": 20027,
+    "pinterest_id": "930134129319977198",
+    "url": "https://www.pinterest.com/pin/930134129319977198/",
+    "title": "Capacho de boas-festas para uma entrada natalina",
+    "published_at": "2026-11-29T15:39:15.621Z",
+    "pin": {
+      "has_been_promoted": false,
+      "parent_pin_id": null,
+      "creative_type": "REGULAR",
+      "link": "https://chiquehome.com.br/products/tapete-capacho-de-natal-para-entrada-cozinha-banheiro-happy-holidays?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_11_23&utm_content=pin_20027",
+      "title": "Capacho de boas-festas para uma entrada natalina",
+      "description": "O capacho de boas-festas leva o clima de Natal à entrada da casa. Combine com uma guirlanda e prepare uma recepção carinhosa para as visitas. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Natal #DecoracaoDeNatal #Brasil",
+      "is_owner": true,
+      "board_section_id": null,
+      "created_at": "2026-11-29T15:39:15",
+      "pin_metrics": null,
+      "alt_text": "Capacho de boas-festas para uma entrada natalina. Produto em novo ambiente.",
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/1a/be/86/1abe86b1638806b9fcebe8586d11459e.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/1a/be/86/1abe86b1638806b9fcebe8586d11459e.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/1a/be/86/1abe86b1638806b9fcebe8586d11459e.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/1a/be/86/1abe86b1638806b9fcebe8586d11459e.jpg"
+          }
+        }
+      },
+      "board_id": "930134197981214286",
+      "is_product": false,
+      "product_tags": [],
+      "is_removable": false,
+      "id": "930134129319977198",
+      "dominant_color": null,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "is_standard": true
+    }
   }
 ]
