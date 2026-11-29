@@ -1,0 +1,29 @@
+{
+  "checkedAt": "2026-11-29T15:50:39.043Z",
+  "dates": [
+    "2026-11-30",
+    "2026-12-06"
+  ],
+  "pins": 35,
+  "distinctProducts": 42,
+  "excludedWeeks": [
+    "2026-10-26",
+    "2026-11-02",
+    "2026-11-09",
+    "2026-11-16",
+    "2026-11-23"
+  ],
+  "excludedProducts": 173,
+  "christmasDates": [],
+  "authorizedRepeatedProducts": [],
+  "unauthorizedRepeats": 0,
+  "availableProducts": 42,
+  "previousWeekPublished": 35,
+  "maxTitleCharacters": 52,
+  "maxDescriptionCharacters": 355,
+  "photos": 14,
+  "newEnvironments": 21,
+  "errors": [],
+  "approval": "approved",
+  "publication": "preparing_github"
+}
