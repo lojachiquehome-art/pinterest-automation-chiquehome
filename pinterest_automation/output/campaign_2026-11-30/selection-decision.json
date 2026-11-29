@@ -1,0 +1,12 @@
+{
+  "userInstruction": "Trocar os dois dias de Natal por outras coleções",
+  "christmasDays": 0,
+  "excludedWeeks": [
+    "2026-10-26",
+    "2026-11-02",
+    "2026-11-09",
+    "2026-11-16",
+    "2026-11-23"
+  ],
+  "approval": "pending_user_review"
+}
