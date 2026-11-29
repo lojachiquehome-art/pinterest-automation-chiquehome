@@ -1,0 +1,32 @@
+{
+  "startedAt": "2026-11-29T15:29:49.461Z",
+  "account": "chiquehome",
+  "credentialUpdated": true,
+  "runs": [
+    {
+      "date": "2026-11-26",
+      "id": 46278520371,
+      "url": "https://github.com/lojachiquehome-art/pinterest-automation-chiquehome/actions/runs/46278520371",
+      "conclusion": "success"
+    },
+    {
+      "date": "2026-11-27",
+      "id": 46278982517,
+      "url": "https://github.com/lojachiquehome-art/pinterest-automation-chiquehome/actions/runs/46278982517",
+      "conclusion": "success"
+    },
+    {
+      "date": "2026-11-28",
+      "id": 46279452025,
+      "url": "https://github.com/lojachiquehome-art/pinterest-automation-chiquehome/actions/runs/46279452025",
+      "conclusion": "success"
+    },
+    {
+      "date": "2026-11-29",
+      "id": 46279915481,
+      "url": "https://github.com/lojachiquehome-art/pinterest-automation-chiquehome/actions/runs/46279915481",
+      "conclusion": "success"
+    }
+  ],
+  "completedAt": "2026-11-29T15:49:49.402Z"
+}
