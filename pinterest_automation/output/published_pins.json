@@ -34522,5 +34522,60 @@
         "username": "chiquehome"
       }
     }
+  },
+  {
+    "row_id": 20025,
+    "pinterest_id": "930134129319977103",
+    "url": "https://www.pinterest.com/pin/930134129319977103/",
+    "title": "Relógio Verona: rosado ou cinza?",
+    "published_at": "2026-11-29T15:37:12.337Z",
+    "pin": {
+      "is_standard": true,
+      "id": "930134129319977103",
+      "link": "https://chiquehome.com.br/collections/relogios-de-parede-e-de-mesa?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_11_23&utm_content=pin_20025",
+      "is_removable": false,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/e5/e0/dd/e5e0dd220feed450cc900e822e0dfc7b.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/e5/e0/dd/e5e0dd220feed450cc900e822e0dfc7b.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/e5/e0/dd/e5e0dd220feed450cc900e822e0dfc7b.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/e5/e0/dd/e5e0dd220feed450cc900e822e0dfc7b.jpg"
+          }
+        }
+      },
+      "pin_metrics": null,
+      "title": "Relógio Verona: rosado ou cinza?",
+      "has_been_promoted": false,
+      "product_tags": [],
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "creative_type": "REGULAR",
+      "is_product": false,
+      "board_id": "930134197981214276",
+      "parent_pin_id": null,
+      "is_owner": true,
+      "created_at": "2026-11-29T15:37:12",
+      "description": "O relógio Verona aparece em duas propostas de cor: rosado e cinza. Compare as opções e escolha o tom que combina com os móveis e as texturas da sua casa. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #RelogioDeParede #Decoracao #Brasil",
+      "dominant_color": null,
+      "alt_text": "Relógio Verona: rosado ou cinza?. Duas opções em ambientes diferentes, em metades superior e inferior.",
+      "board_section_id": null
+    }
   }
 ]
