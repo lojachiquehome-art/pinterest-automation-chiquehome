@@ -35842,5 +35842,60 @@
       "is_removable": false,
       "created_at": "2026-12-03T12:32:02"
     }
+  },
+  {
+    "row_id": 21019,
+    "pinterest_id": "930134129320085394",
+    "url": "https://www.pinterest.com/pin/930134129320085394/",
+    "title": "Lustre pendente LED Espiral dourado",
+    "published_at": "2026-12-03T12:33:04.276Z",
+    "pin": {
+      "product_tags": [],
+      "created_at": "2026-12-03T12:33:03",
+      "parent_pin_id": null,
+      "description": "O lustre pendente LED Espiral dourado traz uma forma marcante ao ambiente. Inspire-se na composição e confira medidas e especificações para escolher o lugar da instalação. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Iluminacao #Decoracao #Brasil",
+      "pin_metrics": null,
+      "title": "Lustre pendente LED Espiral dourado",
+      "board_id": "930134197981214278",
+      "has_been_promoted": false,
+      "id": "930134129320085394",
+      "link": "https://chiquehome.com.br/products/lustre-pendente-para-sala-quarto-cozinha-moderno-led-espiral-dourado?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_11_30&utm_content=pin_21019",
+      "dominant_color": null,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "is_removable": false,
+      "is_standard": true,
+      "board_section_id": null,
+      "is_owner": true,
+      "creative_type": "REGULAR",
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/02/64/47/026447b6504c0926f79a593a37ce5c4c.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/02/64/47/026447b6504c0926f79a593a37ce5c4c.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/02/64/47/026447b6504c0926f79a593a37ce5c4c.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/02/64/47/026447b6504c0926f79a593a37ce5c4c.jpg"
+          }
+        }
+      },
+      "is_product": false,
+      "alt_text": "Lustre pendente LED Espiral dourado. Fotografia oficial da Chique Home."
+    }
   }
 ]
