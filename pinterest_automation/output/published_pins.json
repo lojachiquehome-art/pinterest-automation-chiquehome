@@ -35677,5 +35677,60 @@
       "is_owner": true,
       "has_been_promoted": false
     }
+  },
+  {
+    "row_id": 21016,
+    "pinterest_id": "930134129320085312",
+    "url": "https://www.pinterest.com/pin/930134129320085312/",
+    "title": "Luminária de teto LED circular dourada",
+    "published_at": "2026-12-03T12:30:01.093Z",
+    "pin": {
+      "product_tags": [],
+      "board_id": "930134197981214278",
+      "parent_pin_id": null,
+      "title": "Luminária de teto LED circular dourada",
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "id": "930134129320085312",
+      "has_been_promoted": false,
+      "created_at": "2026-12-03T12:30:00",
+      "creative_type": "REGULAR",
+      "is_standard": true,
+      "link": "https://chiquehome.com.br/products/luminaria-de-teto-para-sala-quarto-cozinha-em-led-circular-dourada?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_11_30&utm_content=pin_21016",
+      "board_section_id": null,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/cf/02/94/cf0294d32fc7431dbdf06d05fbd2171c.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/cf/02/94/cf0294d32fc7431dbdf06d05fbd2171c.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/cf/02/94/cf0294d32fc7431dbdf06d05fbd2171c.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/cf/02/94/cf0294d32fc7431dbdf06d05fbd2171c.jpg"
+          }
+        }
+      },
+      "dominant_color": null,
+      "alt_text": "Luminária de teto LED circular dourada. Fotografia oficial da Chique Home.",
+      "is_removable": false,
+      "description": "A luminária de teto LED circular dourada acrescenta formas curvas à decoração. Conheça o modelo e considere as medidas e especificações para planejar a iluminação do seu ambiente. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Iluminacao #Decoracao #Brasil",
+      "is_product": false,
+      "is_owner": true,
+      "pin_metrics": null
+    }
   }
 ]
