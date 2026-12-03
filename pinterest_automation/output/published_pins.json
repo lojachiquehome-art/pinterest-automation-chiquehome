@@ -35897,5 +35897,60 @@
       "is_product": false,
       "alt_text": "Lustre pendente LED Espiral dourado. Fotografia oficial da Chique Home."
     }
+  },
+  {
+    "row_id": 21020,
+    "pinterest_id": "930134129320085414",
+    "url": "https://www.pinterest.com/pin/930134129320085414/",
+    "title": "Arandelas quadradas: preta ou branca?",
+    "published_at": "2026-12-03T12:34:05.187Z",
+    "pin": {
+      "is_product": false,
+      "board_section_id": null,
+      "pin_metrics": null,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/23/dc/9b/23dc9b1cd38303c9ec45c98b701389ed.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/23/dc/9b/23dc9b1cd38303c9ec45c98b701389ed.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/23/dc/9b/23dc9b1cd38303c9ec45c98b701389ed.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/23/dc/9b/23dc9b1cd38303c9ec45c98b701389ed.jpg"
+          }
+        }
+      },
+      "is_standard": true,
+      "created_at": "2026-12-03T12:34:04",
+      "has_been_promoted": false,
+      "creative_type": "REGULAR",
+      "alt_text": "Arandelas quadradas: preta ou branca?. Duas opções em ambientes diferentes, em metades superior e inferior.",
+      "link": "https://chiquehome.com.br/collections/iluminacao?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_11_30&utm_content=pin_21020",
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "is_removable": false,
+      "dominant_color": null,
+      "product_tags": [],
+      "board_id": "930134197981214278",
+      "description": "As arandelas LED quadradas preta e branca criam duas propostas para iluminar a parede. Explore a coleção e confira as especificações de uso e instalação de cada modelo. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Iluminacao #Decoracao #Brasil",
+      "parent_pin_id": null,
+      "title": "Arandelas quadradas: preta ou branca?",
+      "id": "930134129320085414",
+      "is_owner": true
+    }
   }
 ]
