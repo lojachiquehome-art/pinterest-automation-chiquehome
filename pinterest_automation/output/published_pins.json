@@ -36117,5 +36117,60 @@
       "is_owner": true,
       "title": "Relógio Toscana marrom: tempo com personalidade"
     }
+  },
+  {
+    "row_id": 21024,
+    "pinterest_id": "930134129320113099",
+    "url": "https://www.pinterest.com/pin/930134129320113099/",
+    "title": "Relógio Milano branco para compor a parede",
+    "published_at": "2026-12-04T12:33:03.927Z",
+    "pin": {
+      "parent_pin_id": null,
+      "is_product": false,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "description": "O relógio Milano branco combina com ambientes de tons claros e detalhes naturais. Veja o modelo e inspire-se para valorizar a parede com uma peça da sua rotina. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #RelogioDeParede #Decoracao #Brasil",
+      "is_removable": false,
+      "dominant_color": null,
+      "link": "https://chiquehome.com.br/products/relogio-de-parede-milano-white?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_11_30&utm_content=pin_21024",
+      "created_at": "2026-12-04T12:33:03",
+      "is_owner": true,
+      "is_standard": true,
+      "pin_metrics": null,
+      "id": "930134129320113099",
+      "title": "Relógio Milano branco para compor a parede",
+      "board_id": "930134197981214276",
+      "creative_type": "REGULAR",
+      "has_been_promoted": false,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/cc/0d/40/cc0d40471f6c82d458b5006c87a20646.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/cc/0d/40/cc0d40471f6c82d458b5006c87a20646.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/cc/0d/40/cc0d40471f6c82d458b5006c87a20646.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/cc/0d/40/cc0d40471f6c82d458b5006c87a20646.jpg"
+          }
+        }
+      },
+      "product_tags": [],
+      "board_section_id": null,
+      "alt_text": "Relógio Milano branco para compor a parede. Fotografia oficial da Chique Home."
+    }
   }
 ]
