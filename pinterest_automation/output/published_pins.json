@@ -36392,5 +36392,60 @@
       "creative_type": "REGULAR",
       "is_removable": false
     }
+  },
+  {
+    "row_id": 21029,
+    "pinterest_id": "930134129320147671",
+    "url": "https://www.pinterest.com/pin/930134129320147671/",
+    "title": "Relógio Aurelio rosado e preto para sua cozinha",
+    "published_at": "2026-12-05T15:59:56.380Z",
+    "pin": {
+      "created_at": "2026-12-05T15:59:56",
+      "dominant_color": null,
+      "parent_pin_id": null,
+      "product_tags": [],
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/c5/29/3d/c5293da183da76b4841bbefafa52e7b4.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/c5/29/3d/c5293da183da76b4841bbefafa52e7b4.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/c5/29/3d/c5293da183da76b4841bbefafa52e7b4.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/c5/29/3d/c5293da183da76b4841bbefafa52e7b4.jpg"
+          }
+        }
+      },
+      "pin_metrics": null,
+      "has_been_promoted": false,
+      "creative_type": "REGULAR",
+      "board_id": "930134197981214272",
+      "description": "O relógio Aurelio rosado e preto combina um mostrador escuro com detalhes de destaque. Inspire-se para compor a parede da cozinha com uma peça cheia de personalidade. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Cozinha #Organizacao #Brasil",
+      "is_owner": true,
+      "alt_text": "Relógio Aurelio rosado e preto para sua cozinha. Fotografia oficial da Chique Home.",
+      "board_section_id": null,
+      "title": "Relógio Aurelio rosado e preto para sua cozinha",
+      "link": "https://chiquehome.com.br/products/relogio-de-parede-aurelio-rose-black?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_11_30&utm_content=pin_21029",
+      "is_product": false,
+      "is_removable": false,
+      "id": "930134129320147671",
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "is_standard": true
+    }
   }
 ]
