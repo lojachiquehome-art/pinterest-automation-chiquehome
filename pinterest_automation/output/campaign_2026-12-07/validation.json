@@ -1,0 +1,93 @@
+{
+  "checkedAt": "2026-12-06T13:45:12.924Z",
+  "dates": [
+    "2026-12-07",
+    "2026-12-13"
+  ],
+  "pins": 35,
+  "distinctProducts": 42,
+  "excludedWeeks": [
+    "2026-11-02",
+    "2026-11-09",
+    "2026-11-16",
+    "2026-11-23",
+    "2026-11-30"
+  ],
+  "excludedProducts": 185,
+  "christmasDates": [
+    "2026-12-08",
+    "2026-12-12"
+  ],
+  "authorizedRepeatedProducts": [
+    {
+      "id": "gid://shopify/Product/10061884162353",
+      "title": "Capa para Almofada de Natal 45x45 para Sofá Neve Bordado",
+      "day": 2
+    },
+    {
+      "id": "gid://shopify/Product/10062465270065",
+      "title": "Presépio de Natal Completo em Resina - Decoração de Mesa Natalina",
+      "day": 2
+    },
+    {
+      "id": "gid://shopify/Product/10062506131761",
+      "title": "Trem de Natal Iluminado com LED - Decoração de Mesa Natalina",
+      "day": 2
+    },
+    {
+      "id": "gid://shopify/Product/10069665120561",
+      "title": "Calendário do Advento de Natal - Decoração Natalina de Mesa",
+      "day": 2
+    },
+    {
+      "id": "gid://shopify/Product/10062921072945",
+      "title": "Tapete/Capacho de Natal para Entrada/Cozinha/Banheiro - Welcome",
+      "day": 2
+    },
+    {
+      "id": "gid://shopify/Product/10077243212081",
+      "title": "Tapete/Capacho de Natal para Entrada/Cozinha/Banheiro Vermelho - Merry Christmas",
+      "day": 2
+    },
+    {
+      "id": "gid://shopify/Product/10426812170545",
+      "title": "Tapete/Capacho de Natal para Entrada/Cozinha/Banheiro - Merry Christmas Liso",
+      "day": 6
+    },
+    {
+      "id": "gid://shopify/Product/10428030091569",
+      "title": "Toalha de Mesa para Natal Retangular Impermeável Quadriculada - Xadrez",
+      "day": 6
+    },
+    {
+      "id": "gid://shopify/Product/10061888389425",
+      "title": "Castiçal de Vela para Natal de Luxo - Decoração Natalina de Mesa",
+      "day": 6
+    },
+    {
+      "id": "gid://shopify/Product/10426813972785",
+      "title": "Tapete/Capacho de Natal para Entrada/Cozinha/Banheiro - Merry Christmas Vermelho",
+      "day": 6
+    },
+    {
+      "id": "gid://shopify/Product/10428011020593",
+      "title": "Toalha de Mesa para Natal Retangular Impermeável Quadriculada - Verde",
+      "day": 6
+    },
+    {
+      "id": "gid://shopify/Product/10428016689457",
+      "title": "Toalha de Mesa para Natal Retangular Impermeável Quadriculada - Vermelha",
+      "day": 6
+    }
+  ],
+  "unauthorizedRepeats": 0,
+  "availableProducts": 42,
+  "previousWeekPublished": 35,
+  "maxTitleCharacters": 52,
+  "maxDescriptionCharacters": 356,
+  "photos": 14,
+  "newEnvironments": 21,
+  "errors": [],
+  "approval": "approved",
+  "publication": "preparing_github"
+}
