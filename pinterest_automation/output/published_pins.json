@@ -36887,5 +36887,60 @@
       "board_id": "930134197981214292",
       "is_product": false
     }
+  },
+  {
+    "row_id": 21033,
+    "pinterest_id": "930134129320174102",
+    "url": "https://www.pinterest.com/pin/930134129320174102/",
+    "title": "Relógio de mesa com carregador e luminária 3 em 1",
+    "published_at": "2026-12-06T13:28:15.386Z",
+    "pin": {
+      "link": "https://chiquehome.com.br/products/relogio-de-mesa-digital-carregador-sem-fio-e-luminaria-led-3-em-1?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_11_30&utm_content=pin_21033",
+      "is_removable": false,
+      "has_been_promoted": false,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "creative_type": "REGULAR",
+      "parent_pin_id": null,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/85/89/62/858962b49d6ea0f018041ee0889bf247.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/85/89/62/858962b49d6ea0f018041ee0889bf247.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/85/89/62/858962b49d6ea0f018041ee0889bf247.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/85/89/62/858962b49d6ea0f018041ee0889bf247.jpg"
+          }
+        }
+      },
+      "board_section_id": null,
+      "id": "930134129320174102",
+      "is_owner": true,
+      "dominant_color": null,
+      "created_at": "2026-12-06T13:28:14",
+      "is_product": false,
+      "board_id": "930134197981214292",
+      "is_standard": true,
+      "product_tags": [],
+      "description": "O relógio de mesa digital com carregador sem fio e luminária LED reúne funções no cantinho de descanso. Confira os detalhes e a compatibilidade de carregamento antes de escolher. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #QuartoDecorado #Decoracao #Brasil",
+      "pin_metrics": null,
+      "alt_text": "Relógio de mesa com carregador e luminária 3 em 1. Ambiente com a frase: Um espaço para desacelerar.",
+      "title": "Relógio de mesa com carregador e luminária 3 em 1"
+    }
   }
 ]
