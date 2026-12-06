@@ -1,0 +1,252 @@
+{
+  "checkedAt": "2026-12-06T13:33:24.859Z",
+  "weekPublished": 35,
+  "recovered": 10,
+  "verified": [
+    {
+      "row_id": 21001,
+      "pinterest_id": "930134129320012317",
+      "url": "https://www.pinterest.com/pin/930134129320012317/",
+      "published_at": "2026-11-30T19:44:57.546Z",
+      "status": 200
+    },
+    {
+      "row_id": 21002,
+      "pinterest_id": "930134129320012340",
+      "url": "https://www.pinterest.com/pin/930134129320012340/",
+      "published_at": "2026-11-30T19:45:58.494Z",
+      "status": 200
+    },
+    {
+      "row_id": 21003,
+      "pinterest_id": "930134129320012368",
+      "url": "https://www.pinterest.com/pin/930134129320012368/",
+      "published_at": "2026-11-30T19:46:59.481Z",
+      "status": 200
+    },
+    {
+      "row_id": 21004,
+      "pinterest_id": "930134129320012391",
+      "url": "https://www.pinterest.com/pin/930134129320012391/",
+      "published_at": "2026-11-30T19:48:00.694Z",
+      "status": 200
+    },
+    {
+      "row_id": 21005,
+      "pinterest_id": "930134129320012413",
+      "url": "https://www.pinterest.com/pin/930134129320012413/",
+      "published_at": "2026-11-30T19:49:01.869Z",
+      "status": 200
+    },
+    {
+      "row_id": 21011,
+      "pinterest_id": "930134129320057713",
+      "url": "https://www.pinterest.com/pin/930134129320057713/",
+      "published_at": "2026-12-02T12:30:02.051Z",
+      "status": 200
+    },
+    {
+      "row_id": 21012,
+      "pinterest_id": "930134129320057738",
+      "url": "https://www.pinterest.com/pin/930134129320057738/",
+      "published_at": "2026-12-02T12:31:03.039Z",
+      "status": 200
+    },
+    {
+      "row_id": 21013,
+      "pinterest_id": "930134129320057755",
+      "url": "https://www.pinterest.com/pin/930134129320057755/",
+      "published_at": "2026-12-02T12:32:03.860Z",
+      "status": 200
+    },
+    {
+      "row_id": 21014,
+      "pinterest_id": "930134129320057783",
+      "url": "https://www.pinterest.com/pin/930134129320057783/",
+      "published_at": "2026-12-02T12:33:04.668Z",
+      "status": 200
+    },
+    {
+      "row_id": 21015,
+      "pinterest_id": "930134129320057797",
+      "url": "https://www.pinterest.com/pin/930134129320057797/",
+      "published_at": "2026-12-02T12:34:05.566Z",
+      "status": 200
+    },
+    {
+      "row_id": 21016,
+      "pinterest_id": "930134129320085312",
+      "url": "https://www.pinterest.com/pin/930134129320085312/",
+      "published_at": "2026-12-03T12:30:01.093Z",
+      "status": 200
+    },
+    {
+      "row_id": 21017,
+      "pinterest_id": "930134129320085344",
+      "url": "https://www.pinterest.com/pin/930134129320085344/",
+      "published_at": "2026-12-03T12:31:01.966Z",
+      "status": 200
+    },
+    {
+      "row_id": 21018,
+      "pinterest_id": "930134129320085369",
+      "url": "https://www.pinterest.com/pin/930134129320085369/",
+      "published_at": "2026-12-03T12:32:03.016Z",
+      "status": 200
+    },
+    {
+      "row_id": 21019,
+      "pinterest_id": "930134129320085394",
+      "url": "https://www.pinterest.com/pin/930134129320085394/",
+      "published_at": "2026-12-03T12:33:04.276Z",
+      "status": 200
+    },
+    {
+      "row_id": 21020,
+      "pinterest_id": "930134129320085414",
+      "url": "https://www.pinterest.com/pin/930134129320085414/",
+      "published_at": "2026-12-03T12:34:05.187Z",
+      "status": 200
+    },
+    {
+      "row_id": 21021,
+      "pinterest_id": "930134129320113053",
+      "url": "https://www.pinterest.com/pin/930134129320113053/",
+      "published_at": "2026-12-04T12:30:01.070Z",
+      "status": 200
+    },
+    {
+      "row_id": 21022,
+      "pinterest_id": "930134129320113062",
+      "url": "https://www.pinterest.com/pin/930134129320113062/",
+      "published_at": "2026-12-04T12:31:01.995Z",
+      "status": 200
+    },
+    {
+      "row_id": 21023,
+      "pinterest_id": "930134129320113070",
+      "url": "https://www.pinterest.com/pin/930134129320113070/",
+      "published_at": "2026-12-04T12:32:03.008Z",
+      "status": 200
+    },
+    {
+      "row_id": 21024,
+      "pinterest_id": "930134129320113099",
+      "url": "https://www.pinterest.com/pin/930134129320113099/",
+      "published_at": "2026-12-04T12:33:03.927Z",
+      "status": 200
+    },
+    {
+      "row_id": 21025,
+      "pinterest_id": "930134129320113120",
+      "url": "https://www.pinterest.com/pin/930134129320113120/",
+      "published_at": "2026-12-04T12:34:04.974Z",
+      "status": 200
+    },
+    {
+      "row_id": 21026,
+      "pinterest_id": "930134129320147600",
+      "url": "https://www.pinterest.com/pin/930134129320147600/",
+      "published_at": "2026-12-05T15:56:53.370Z",
+      "status": 200
+    },
+    {
+      "row_id": 21027,
+      "pinterest_id": "930134129320147620",
+      "url": "https://www.pinterest.com/pin/930134129320147620/",
+      "published_at": "2026-12-05T15:57:54.517Z",
+      "status": 200
+    },
+    {
+      "row_id": 21028,
+      "pinterest_id": "930134129320147642",
+      "url": "https://www.pinterest.com/pin/930134129320147642/",
+      "published_at": "2026-12-05T15:58:55.509Z",
+      "status": 200
+    },
+    {
+      "row_id": 21029,
+      "pinterest_id": "930134129320147671",
+      "url": "https://www.pinterest.com/pin/930134129320147671/",
+      "published_at": "2026-12-05T15:59:56.380Z",
+      "status": 200
+    },
+    {
+      "row_id": 21030,
+      "pinterest_id": "930134129320147702",
+      "url": "https://www.pinterest.com/pin/930134129320147702/",
+      "published_at": "2026-12-05T16:00:57.212Z",
+      "status": 200
+    },
+    {
+      "row_id": 21006,
+      "pinterest_id": "930134129320173960",
+      "url": "https://www.pinterest.com/pin/930134129320173960/",
+      "published_at": "2026-12-06T13:21:08.430Z",
+      "status": 200
+    },
+    {
+      "row_id": 21007,
+      "pinterest_id": "930134129320173974",
+      "url": "https://www.pinterest.com/pin/930134129320173974/",
+      "published_at": "2026-12-06T13:22:09.413Z",
+      "status": 200
+    },
+    {
+      "row_id": 21008,
+      "pinterest_id": "930134129320173995",
+      "url": "https://www.pinterest.com/pin/930134129320173995/",
+      "published_at": "2026-12-06T13:23:10.755Z",
+      "status": 200
+    },
+    {
+      "row_id": 21009,
+      "pinterest_id": "930134129320174017",
+      "url": "https://www.pinterest.com/pin/930134129320174017/",
+      "published_at": "2026-12-06T13:24:11.562Z",
+      "status": 200
+    },
+    {
+      "row_id": 21010,
+      "pinterest_id": "930134129320174035",
+      "url": "https://www.pinterest.com/pin/930134129320174035/",
+      "published_at": "2026-12-06T13:25:12.414Z",
+      "status": 200
+    },
+    {
+      "row_id": 21031,
+      "pinterest_id": "930134129320174059",
+      "url": "https://www.pinterest.com/pin/930134129320174059/",
+      "published_at": "2026-12-06T13:26:13.278Z",
+      "status": 200
+    },
+    {
+      "row_id": 21032,
+      "pinterest_id": "930134129320174081",
+      "url": "https://www.pinterest.com/pin/930134129320174081/",
+      "published_at": "2026-12-06T13:27:14.240Z",
+      "status": 200
+    },
+    {
+      "row_id": 21033,
+      "pinterest_id": "930134129320174102",
+      "url": "https://www.pinterest.com/pin/930134129320174102/",
+      "published_at": "2026-12-06T13:28:15.386Z",
+      "status": 200
+    },
+    {
+      "row_id": 21034,
+      "pinterest_id": "930134129320174127",
+      "url": "https://www.pinterest.com/pin/930134129320174127/",
+      "published_at": "2026-12-06T13:29:16.736Z",
+      "status": 200
+    },
+    {
+      "row_id": 21035,
+      "pinterest_id": "930134129320174149",
+      "url": "https://www.pinterest.com/pin/930134129320174149/",
+      "published_at": "2026-12-06T13:30:17.744Z",
+      "status": 200
+    }
+  ]
+}

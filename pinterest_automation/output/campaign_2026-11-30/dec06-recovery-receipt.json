@@ -1,0 +1,30 @@
+{
+  "startedAt": "2026-12-06T13:23:05.304Z",
+  "missingIds": [
+    21006,
+    21007,
+    21008,
+    21009,
+    21010,
+    21031,
+    21032,
+    21033,
+    21034,
+    21035
+  ],
+  "runs": [
+    {
+      "date": "2026-12-01",
+      "id": 47654424796,
+      "url": "https://github.com/lojachiquehome-art/pinterest-automation-chiquehome/actions/runs/47654424796",
+      "conclusion": "success"
+    },
+    {
+      "date": "2026-12-06",
+      "id": 47654899078,
+      "url": "https://github.com/lojachiquehome-art/pinterest-automation-chiquehome/actions/runs/47654899078",
+      "conclusion": "success"
+    }
+  ],
+  "completedAt": "2026-12-06T13:32:55.017Z"
+}
