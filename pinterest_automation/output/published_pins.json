@@ -36557,5 +36557,60 @@
       "product_tags": [],
       "pin_metrics": null
     }
+  },
+  {
+    "row_id": 21007,
+    "pinterest_id": "930134129320173974",
+    "url": "https://www.pinterest.com/pin/930134129320173974/",
+    "title": "Suporte para toalha de banho: cuidado na organização",
+    "published_at": "2026-12-06T13:22:09.413Z",
+    "pin": {
+      "has_been_promoted": false,
+      "is_owner": true,
+      "created_at": "2026-12-06T13:22:09",
+      "link": "https://chiquehome.com.br/products/suporte-para-toalha-banheiro-moderno-decoracao?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_11_30&utm_content=pin_21007",
+      "dominant_color": null,
+      "is_standard": true,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "description": "O suporte para toalha de banho ajuda a definir um lugar para esse item da rotina. Inspire-se na composição do banheiro e confira os detalhes para escolher a posição de instalação. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Banheiro #Organizacao #Brasil",
+      "board_section_id": null,
+      "id": "930134129320173974",
+      "parent_pin_id": null,
+      "pin_metrics": null,
+      "alt_text": "Suporte para toalha de banho: cuidado na organização. Produto em novo ambiente.",
+      "creative_type": "REGULAR",
+      "product_tags": [],
+      "board_id": "930134197981214275",
+      "is_removable": false,
+      "is_product": false,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/ad/a3/06/ada306794378cd3912dd8dd47626d740.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/ad/a3/06/ada306794378cd3912dd8dd47626d740.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/ad/a3/06/ada306794378cd3912dd8dd47626d740.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/ad/a3/06/ada306794378cd3912dd8dd47626d740.jpg"
+          }
+        }
+      },
+      "title": "Suporte para toalha de banho: cuidado na organização"
+    }
   }
 ]
