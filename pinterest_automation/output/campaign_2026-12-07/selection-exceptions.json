@@ -1,0 +1,82 @@
+{
+  "authorized": true,
+  "authorizedAt": "2026-12-06",
+  "authorization": "Sim, pode retomar os 12 produtos de Natal usados há mais tempo, com novos ambientes. Finalize a prévia de 07/12 a 13/12.",
+  "ids": [
+    "10061884162353",
+    "10062465270065",
+    "10062506131761",
+    "10069665120561",
+    "10062921072945",
+    "10077243212081",
+    "10426812170545",
+    "10428030091569",
+    "10061888389425",
+    "10426813972785",
+    "10428011020593",
+    "10428016689457"
+  ],
+  "products": [
+    {
+      "id": "gid://shopify/Product/10061884162353",
+      "title": "Capa para Almofada de Natal 45x45 para Sofá Neve Bordado",
+      "lastWeek": "2026-11-09"
+    },
+    {
+      "id": "gid://shopify/Product/10061888389425",
+      "title": "Castiçal de Vela para Natal de Luxo - Decoração Natalina de Mesa",
+      "lastWeek": "2026-11-16"
+    },
+    {
+      "id": "gid://shopify/Product/10062465270065",
+      "title": "Presépio de Natal Completo em Resina - Decoração de Mesa Natalina",
+      "lastWeek": "2026-11-09"
+    },
+    {
+      "id": "gid://shopify/Product/10062506131761",
+      "title": "Trem de Natal Iluminado com LED - Decoração de Mesa Natalina",
+      "lastWeek": "2026-11-09"
+    },
+    {
+      "id": "gid://shopify/Product/10062921072945",
+      "title": "Tapete/Capacho de Natal para Entrada/Cozinha/Banheiro - Welcome",
+      "lastWeek": "2026-11-09"
+    },
+    {
+      "id": "gid://shopify/Product/10069665120561",
+      "title": "Calendário do Advento de Natal - Decoração Natalina de Mesa",
+      "lastWeek": "2026-11-09"
+    },
+    {
+      "id": "gid://shopify/Product/10077243212081",
+      "title": "Tapete/Capacho de Natal para Entrada/Cozinha/Banheiro Vermelho - Merry Christmas",
+      "lastWeek": "2026-11-09"
+    },
+    {
+      "id": "gid://shopify/Product/10426812170545",
+      "title": "Tapete/Capacho de Natal para Entrada/Cozinha/Banheiro - Merry Christmas Liso",
+      "lastWeek": "2026-11-09"
+    },
+    {
+      "id": "gid://shopify/Product/10426813972785",
+      "title": "Tapete/Capacho de Natal para Entrada/Cozinha/Banheiro - Merry Christmas Vermelho",
+      "lastWeek": "2026-11-09"
+    },
+    {
+      "id": "gid://shopify/Product/10428011020593",
+      "title": "Toalha de Mesa para Natal Retangular Impermeável Quadriculada - Verde",
+      "lastWeek": "2026-11-09"
+    },
+    {
+      "id": "gid://shopify/Product/10428016689457",
+      "title": "Toalha de Mesa para Natal Retangular Impermeável Quadriculada - Vermelha",
+      "lastWeek": "2026-11-09"
+    },
+    {
+      "id": "gid://shopify/Product/10428030091569",
+      "title": "Toalha de Mesa para Natal Retangular Impermeável Quadriculada - Xadrez",
+      "lastWeek": "2026-11-09"
+    }
+  ],
+  "scope": "Somente Natal em 08 e 12/12; não equivale à aprovação final da campanha"
+}
