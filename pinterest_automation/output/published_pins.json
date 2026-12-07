@@ -37052,5 +37052,60 @@
       },
       "creative_type": "REGULAR"
     }
+  },
+  {
+    "row_id": 22001,
+    "pinterest_id": "930134129320215087",
+    "url": "https://www.pinterest.com/pin/930134129320215087/",
+    "title": "Mesinha lateral redonda de 2 níveis em branco suave",
+    "published_at": "2026-12-07T20:13:59.391Z",
+    "pin": {
+      "link": "https://chiquehome.com.br/products/mesinha-de-canto-lateral-2-niveis-redonda-off-white?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_07&utm_content=pin_22001",
+      "created_at": "2026-12-07T20:13:59",
+      "title": "Mesinha lateral redonda de 2 níveis em branco suave",
+      "parent_pin_id": null,
+      "has_been_promoted": false,
+      "is_standard": true,
+      "id": "930134129320215087",
+      "alt_text": "Mesinha lateral redonda de 2 níveis em branco suave. Fotografia oficial da Chique Home.",
+      "product_tags": [],
+      "dominant_color": null,
+      "creative_type": "REGULAR",
+      "is_removable": false,
+      "pin_metrics": null,
+      "board_id": "930134197981214271",
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "is_product": false,
+      "is_owner": true,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/54/f5/21/54f52194e54efc0cec21085d28802988.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/54/f5/21/54f52194e54efc0cec21085d28802988.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/54/f5/21/54f52194e54efc0cec21085d28802988.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/54/f5/21/54f52194e54efc0cec21085d28802988.jpg"
+          }
+        }
+      },
+      "description": "A mesinha lateral redonda de 2 níveis em branco suave cria um apoio para os pequenos momentos da rotina. Inspire-se para combinar livros, flores e sua xícara ao lado do sofá. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #MesaLateral #Decoracao #Brasil",
+      "board_section_id": null
+    }
   }
 ]
