@@ -37107,5 +37107,60 @@
       "description": "A mesinha lateral redonda de 2 níveis em branco suave cria um apoio para os pequenos momentos da rotina. Inspire-se para combinar livros, flores e sua xícara ao lado do sofá. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #MesaLateral #Decoracao #Brasil",
       "board_section_id": null
     }
+  },
+  {
+    "row_id": 22002,
+    "pinterest_id": "930134129320215096",
+    "url": "https://www.pinterest.com/pin/930134129320215096/",
+    "title": "Mesinha retrô em madeira e branco para a sala",
+    "published_at": "2026-12-07T20:15:00.396Z",
+    "pin": {
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/98/38/a4/9838a44080020563f68aaed9dcd17074.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/98/38/a4/9838a44080020563f68aaed9dcd17074.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/98/38/a4/9838a44080020563f68aaed9dcd17074.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/98/38/a4/9838a44080020563f68aaed9dcd17074.jpg"
+          }
+        }
+      },
+      "created_at": "2026-12-07T20:14:59",
+      "is_product": false,
+      "dominant_color": null,
+      "pin_metrics": null,
+      "alt_text": "Mesinha retrô em madeira e branco para a sala. Produto em novo ambiente.",
+      "creative_type": "REGULAR",
+      "id": "930134129320215096",
+      "is_standard": true,
+      "board_id": "930134197981214271",
+      "description": "A mesinha lateral retrô redonda em madeira e branco acompanha o cantinho de descanso com leveza. Confira as medidas e inspire-se para compor seu espaço ao lado da poltrona. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #MesaLateral #Decoracao #Brasil",
+      "parent_pin_id": null,
+      "has_been_promoted": false,
+      "board_section_id": null,
+      "title": "Mesinha retrô em madeira e branco para a sala",
+      "is_removable": false,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "link": "https://chiquehome.com.br/products/mesinha-de-canto-lateral-sofa-sala-quarto-redonda-wood-white?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_07&utm_content=pin_22002",
+      "is_owner": true,
+      "product_tags": []
+    }
   }
 ]
