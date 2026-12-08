@@ -37547,5 +37547,60 @@
       "parent_pin_id": null,
       "board_section_id": null
     }
+  },
+  {
+    "row_id": 22010,
+    "pinterest_id": "930134129320242923",
+    "url": "https://www.pinterest.com/pin/930134129320242923/",
+    "title": "Capachos de Natal para uma entrada acolhedora",
+    "published_at": "2026-12-08T19:09:46.989Z",
+    "pin": {
+      "is_product": false,
+      "is_owner": true,
+      "board_section_id": null,
+      "has_been_promoted": false,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "pin_metrics": null,
+      "creative_type": "REGULAR",
+      "is_removable": false,
+      "created_at": "2026-12-08T19:09:46",
+      "title": "Capachos de Natal para uma entrada acolhedora",
+      "description": "Dois capachos natalinos em entradas diferentes: detalhes para receber com carinho desde a porta. Conheça a coleção de Natal da Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Natal #Decoracao #Brasil",
+      "dominant_color": null,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/d9/b6/54/d9b6546a14151da16f0642796c5f1053.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/d9/b6/54/d9b6546a14151da16f0642796c5f1053.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/d9/b6/54/d9b6546a14151da16f0642796c5f1053.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/d9/b6/54/d9b6546a14151da16f0642796c5f1053.jpg"
+          }
+        }
+      },
+      "id": "930134129320242923",
+      "board_id": "930134197981214271",
+      "is_standard": true,
+      "product_tags": [],
+      "alt_text": "Capachos de Natal para uma entrada acolhedora. Duas opções em ambientes diferentes, em metades superior e inferior.",
+      "parent_pin_id": null,
+      "link": "https://chiquehome.com.br/collections/decoracao-de-natal-2026?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_07&utm_content=pin_22010"
+    }
   }
 ]
