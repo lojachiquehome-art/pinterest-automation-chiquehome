@@ -37382,5 +37382,60 @@
       "is_standard": true,
       "is_removable": false
     }
+  },
+  {
+    "row_id": 22007,
+    "pinterest_id": "930134129320242833",
+    "url": "https://www.pinterest.com/pin/930134129320242833/",
+    "title": "Presépio de Natal em resina para decorar a casa",
+    "published_at": "2026-12-08T19:06:44.263Z",
+    "pin": {
+      "alt_text": "Presépio de Natal em resina para decorar a casa. Produto em novo ambiente.",
+      "product_tags": [],
+      "created_at": "2026-12-08T19:06:43",
+      "id": "930134129320242833",
+      "parent_pin_id": null,
+      "pin_metrics": null,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "title": "Presépio de Natal em resina para decorar a casa",
+      "is_product": false,
+      "is_owner": true,
+      "has_been_promoted": false,
+      "is_removable": false,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/51/71/06/5171066b01aee7dfad72a58c1fbabde4.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/51/71/06/5171066b01aee7dfad72a58c1fbabde4.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/51/71/06/5171066b01aee7dfad72a58c1fbabde4.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/51/71/06/5171066b01aee7dfad72a58c1fbabde4.jpg"
+          }
+        }
+      },
+      "creative_type": "REGULAR",
+      "is_standard": true,
+      "description": "O presépio de Natal em resina valoriza o cantinho de celebração com suas figuras delicadas. Inspire sua decoração natalina com Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Natal #Decoracao #Brasil",
+      "board_id": "930134197981214271",
+      "dominant_color": null,
+      "link": "https://chiquehome.com.br/products/presepio-de-natal-completo-em-resina-decoracao-de-mesa-natalina?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_07&utm_content=pin_22007",
+      "board_section_id": null
+    }
   }
 ]
