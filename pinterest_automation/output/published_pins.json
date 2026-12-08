@@ -37492,5 +37492,60 @@
       "alt_text": "Trem de Natal com LED: magia na decoração. Ambiente com a frase: A magia começa em casa.",
       "has_been_promoted": false
     }
+  },
+  {
+    "row_id": 22009,
+    "pinterest_id": "930134129320242896",
+    "url": "https://www.pinterest.com/pin/930134129320242896/",
+    "title": "Calendário do Advento com gnomo para o Natal",
+    "published_at": "2026-12-08T19:08:45.950Z",
+    "pin": {
+      "is_product": false,
+      "is_standard": true,
+      "is_owner": true,
+      "link": "https://chiquehome.com.br/products/calendario-do-advento-de-natal-decoracao-natalina-de-mesa?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_07&utm_content=pin_22009",
+      "has_been_promoted": false,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "creative_type": "REGULAR",
+      "description": "O calendário do Advento com gnomo transforma a contagem para o Natal em um detalhe da decoração. Descubra os enfeites natalinos da Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Natal #Decoracao #Brasil",
+      "id": "930134129320242896",
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/70/77/3d/70773d5a062d3c1b1741573751006137.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/70/77/3d/70773d5a062d3c1b1741573751006137.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/70/77/3d/70773d5a062d3c1b1741573751006137.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/70/77/3d/70773d5a062d3c1b1741573751006137.jpg"
+          }
+        }
+      },
+      "product_tags": [],
+      "is_removable": false,
+      "dominant_color": null,
+      "alt_text": "Calendário do Advento com gnomo para o Natal. Fotografia oficial da Chique Home.",
+      "pin_metrics": null,
+      "created_at": "2026-12-08T19:08:45",
+      "title": "Calendário do Advento com gnomo para o Natal",
+      "board_id": "930134197981214271",
+      "parent_pin_id": null,
+      "board_section_id": null
+    }
   }
 ]
