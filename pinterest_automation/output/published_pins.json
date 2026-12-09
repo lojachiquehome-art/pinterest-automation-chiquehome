@@ -37767,5 +37767,60 @@
       "is_standard": true,
       "creative_type": "REGULAR"
     }
+  },
+  {
+    "row_id": 22014,
+    "pinterest_id": "930134129320275349",
+    "url": "https://www.pinterest.com/pin/930134129320275349/",
+    "title": "Castiçal dourado para uma mesa com brilho",
+    "published_at": "2026-12-09T21:46:55.027Z",
+    "pin": {
+      "creative_type": "REGULAR",
+      "board_section_id": null,
+      "has_been_promoted": false,
+      "is_standard": true,
+      "pin_metrics": null,
+      "is_owner": true,
+      "parent_pin_id": null,
+      "product_tags": [],
+      "description": "O castiçal dourado acrescenta um detalhe luminoso à decoração da mesa. Conheça as opções do modelo e inspire-se para compor um aparador com peças de diferentes alturas. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #SalaDeEstar #Decoracao #Brasil",
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/85/17/e8/8517e853f013f1bc3d4f8e0bb4f3f02a.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/85/17/e8/8517e853f013f1bc3d4f8e0bb4f3f02a.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/85/17/e8/8517e853f013f1bc3d4f8e0bb4f3f02a.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/85/17/e8/8517e853f013f1bc3d4f8e0bb4f3f02a.jpg"
+          }
+        }
+      },
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "dominant_color": null,
+      "board_id": "930134197981214271",
+      "id": "930134129320275349",
+      "created_at": "2026-12-09T21:46:54",
+      "alt_text": "Castiçal dourado para uma mesa com brilho. Fotografia oficial da Chique Home.",
+      "link": "https://chiquehome.com.br/products/castical-de-vela-dourado-para-mesa-decoracao?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_07&utm_content=pin_22014",
+      "is_removable": false,
+      "is_product": false,
+      "title": "Castiçal dourado para uma mesa com brilho"
+    }
   }
 ]
