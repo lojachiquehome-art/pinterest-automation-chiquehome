@@ -37987,5 +37987,60 @@
       "board_id": "930134197981214292",
       "is_owner": true
     }
+  },
+  {
+    "row_id": 22018,
+    "pinterest_id": "930134129320307733",
+    "url": "https://www.pinterest.com/pin/930134129320307733/",
+    "title": "Capa de almofada 45x45 para renovar o aconchego",
+    "published_at": "2026-12-10T23:35:59.919Z",
+    "pin": {
+      "has_been_promoted": false,
+      "is_product": false,
+      "creative_type": "REGULAR",
+      "is_standard": true,
+      "dominant_color": null,
+      "description": "A capa de almofada 45x45 listrada ou lisa oferece opções para compor seu cantinho de descanso. Explore as cores e inspire-se para combinar tecidos e texturas na decoração. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #QuartoDecorado #Decoracao #Brasil",
+      "id": "930134129320307733",
+      "created_at": "2026-12-10T23:35:59",
+      "is_removable": false,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/80/88/e0/8088e0d49ec8a8ce5c3af6f05bef89b4.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/80/88/e0/8088e0d49ec8a8ce5c3af6f05bef89b4.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/80/88/e0/8088e0d49ec8a8ce5c3af6f05bef89b4.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/80/88/e0/8088e0d49ec8a8ce5c3af6f05bef89b4.jpg"
+          }
+        }
+      },
+      "parent_pin_id": null,
+      "product_tags": [],
+      "title": "Capa de almofada 45x45 para renovar o aconchego",
+      "pin_metrics": null,
+      "is_owner": true,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "alt_text": "Capa de almofada 45x45 para renovar o aconchego. Ambiente com a frase: Aconchego para terminar o dia.",
+      "board_section_id": null,
+      "link": "https://chiquehome.com.br/products/capa-de-almofada-45x45-para-sofa-listrada-lisa-decorativa?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_07&utm_content=pin_22018",
+      "board_id": "930134197981214292"
+    }
   }
 ]
