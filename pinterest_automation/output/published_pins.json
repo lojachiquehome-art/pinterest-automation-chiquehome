@@ -38207,5 +38207,60 @@
       },
       "is_removable": false
     }
+  },
+  {
+    "row_id": 22022,
+    "pinterest_id": "930134129320336132",
+    "url": "https://www.pinterest.com/pin/930134129320336132/",
+    "title": "Arandela de parede LED para iluminar com presença",
+    "published_at": "2026-12-11T23:57:30.371Z",
+    "pin": {
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/35/77/13/35771338d867b8a96363ca97cb6ed9bc.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/35/77/13/35771338d867b8a96363ca97cb6ed9bc.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/35/77/13/35771338d867b8a96363ca97cb6ed9bc.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/35/77/13/35771338d867b8a96363ca97cb6ed9bc.jpg"
+          }
+        }
+      },
+      "has_been_promoted": false,
+      "is_product": false,
+      "description": "A arandela de parede LED cria um ponto de luz na composição do ambiente. Conheça as especificações de uso e instalação e inspire-se para valorizar os detalhes da sua casa. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Iluminacao #Decoracao #Brasil",
+      "board_id": "930134197981214278",
+      "pin_metrics": null,
+      "product_tags": [],
+      "id": "930134129320336132",
+      "dominant_color": null,
+      "is_removable": false,
+      "alt_text": "Arandela de parede LED para iluminar com presença. Produto em novo ambiente.",
+      "parent_pin_id": null,
+      "created_at": "2026-12-11T23:57:30",
+      "link": "https://chiquehome.com.br/products/arandela-de-parede-externa-interna-luminaria-led?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_07&utm_content=pin_22022",
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "title": "Arandela de parede LED para iluminar com presença",
+      "board_section_id": null,
+      "creative_type": "REGULAR",
+      "is_owner": true,
+      "is_standard": true
+    }
   }
 ]
