@@ -38262,5 +38262,60 @@
       "is_owner": true,
       "is_standard": true
     }
+  },
+  {
+    "row_id": 22023,
+    "pinterest_id": "930134129320336142",
+    "url": "https://www.pinterest.com/pin/930134129320336142/",
+    "title": "Lustre pendente LED preto para sala de jantar",
+    "published_at": "2026-12-11T23:58:31.188Z",
+    "pin": {
+      "created_at": "2026-12-11T23:58:30",
+      "alt_text": "Lustre pendente LED preto para sala de jantar. Ambiente com a frase: Ilumine seus melhores momentos.",
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "board_id": "930134197981214278",
+      "product_tags": [],
+      "is_product": false,
+      "creative_type": "REGULAR",
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/58/3b/c2/583bc2e72155b2b84cd1b40d41bb685e.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/58/3b/c2/583bc2e72155b2b84cd1b40d41bb685e.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/58/3b/c2/583bc2e72155b2b84cd1b40d41bb685e.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/58/3b/c2/583bc2e72155b2b84cd1b40d41bb685e.jpg"
+          }
+        }
+      },
+      "board_section_id": null,
+      "is_standard": true,
+      "parent_pin_id": null,
+      "title": "Lustre pendente LED preto para sala de jantar",
+      "id": "930134129320336142",
+      "has_been_promoted": false,
+      "pin_metrics": null,
+      "is_removable": false,
+      "description": "O lustre pendente LED preto destaca a área da mesa com uma forma marcante. Confira as dimensões e especificações para planejar uma composição que combine com seu espaço. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Iluminacao #Decoracao #Brasil",
+      "is_owner": true,
+      "dominant_color": null,
+      "link": "https://chiquehome.com.br/products/lustre-pendente-para-sala-de-jantar-cozinha-moderno-led-preto?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_07&utm_content=pin_22023"
+    }
   }
 ]
