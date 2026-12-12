@@ -38537,5 +38537,60 @@
       "product_tags": [],
       "pin_metrics": null
     }
+  },
+  {
+    "row_id": 22028,
+    "pinterest_id": "930134129320361391",
+    "url": "https://www.pinterest.com/pin/930134129320361391/",
+    "title": "Castiçal natalino dourado para uma mesa especial",
+    "published_at": "2026-12-12T22:46:18.203Z",
+    "pin": {
+      "is_product": false,
+      "created_at": "2026-12-12T22:46:17",
+      "board_id": "930134197981214279",
+      "description": "Prepare a casa para celebrar com o castiçal natalino dourado. Um detalhe luminoso para compor a mesa de Natal com Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Natal #Decoracao #Brasil",
+      "creative_type": "REGULAR",
+      "board_section_id": null,
+      "dominant_color": null,
+      "product_tags": [],
+      "id": "930134129320361391",
+      "title": "Castiçal natalino dourado para uma mesa especial",
+      "link": "https://chiquehome.com.br/products/castical-de-vela-para-natal-de-luxo-decoracao-natalina-de-mesa?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_07&utm_content=pin_22028",
+      "has_been_promoted": false,
+      "is_standard": true,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/3f/41/b3/3f41b3a18389d58eaf44765129b9888d.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/3f/41/b3/3f41b3a18389d58eaf44765129b9888d.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/3f/41/b3/3f41b3a18389d58eaf44765129b9888d.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/3f/41/b3/3f41b3a18389d58eaf44765129b9888d.jpg"
+          }
+        }
+      },
+      "parent_pin_id": null,
+      "is_owner": true,
+      "is_removable": false,
+      "alt_text": "Castiçal natalino dourado para uma mesa especial. Ambiente com a frase: Prepare a casa para celebrar.",
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "pin_metrics": null
+    }
   }
 ]
