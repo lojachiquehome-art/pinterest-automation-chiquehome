@@ -38592,5 +38592,60 @@
       },
       "pin_metrics": null
     }
+  },
+  {
+    "row_id": 22029,
+    "pinterest_id": "930134129320361417",
+    "url": "https://www.pinterest.com/pin/930134129320361417/",
+    "title": "Capacho natalino vermelho com renas douradas",
+    "published_at": "2026-12-12T22:47:19.121Z",
+    "pin": {
+      "pin_metrics": null,
+      "link": "https://chiquehome.com.br/products/tapete-capacho-de-natal-para-entrada-cozinha-banheiro-merry-christmas-vermelho?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_07&utm_content=pin_22029",
+      "is_product": false,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/66/f5/42/66f54253b4b2191b6d011eb3ff2b8c86.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/66/f5/42/66f54253b4b2191b6d011eb3ff2b8c86.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/66/f5/42/66f54253b4b2191b6d011eb3ff2b8c86.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/66/f5/42/66f54253b4b2191b6d011eb3ff2b8c86.jpg"
+          }
+        }
+      },
+      "creative_type": "REGULAR",
+      "is_removable": false,
+      "is_owner": true,
+      "parent_pin_id": null,
+      "alt_text": "Capacho natalino vermelho com renas douradas. Foto Shopify com cenário estendido para formato vertical.",
+      "board_section_id": null,
+      "product_tags": [],
+      "id": "930134129320361417",
+      "dominant_color": null,
+      "description": "O capacho vermelho com renas douradas leva o clima de Natal à entrada da casa. Explore os detalhes da coleção natalina Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Natal #Decoracao #Brasil",
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "is_standard": true,
+      "created_at": "2026-12-12T22:47:18",
+      "has_been_promoted": false,
+      "board_id": "930134197981214279",
+      "title": "Capacho natalino vermelho com renas douradas"
+    }
   }
 ]
