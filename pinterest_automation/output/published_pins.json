@@ -38482,5 +38482,60 @@
       "is_product": false,
       "is_owner": true
     }
+  },
+  {
+    "row_id": 22027,
+    "pinterest_id": "930134129320361376",
+    "url": "https://www.pinterest.com/pin/930134129320361376/",
+    "title": "Toalha de mesa xadrez para celebrar o Natal",
+    "published_at": "2026-12-12T22:45:16.920Z",
+    "pin": {
+      "dominant_color": null,
+      "created_at": "2026-12-12T22:45:16",
+      "is_standard": true,
+      "creative_type": "REGULAR",
+      "alt_text": "Toalha de mesa xadrez para celebrar o Natal. Produto em novo ambiente.",
+      "parent_pin_id": null,
+      "board_section_id": null,
+      "board_id": "930134197981214279",
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "is_product": false,
+      "title": "Toalha de mesa xadrez para celebrar o Natal",
+      "id": "930134129320361376",
+      "link": "https://chiquehome.com.br/products/toalha-de-mesa-para-natal-retangular-impermeavel-quadriculada-xadrez?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_07&utm_content=pin_22027",
+      "description": "A toalha de mesa natalina xadrez dá cor aos encontros de dezembro. Inspire uma mesa acolhedora para receber com Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Natal #Decoracao #Brasil",
+      "is_owner": true,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/27/7b/f2/277bf2c18001c09a9084fbdf34100aff.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/27/7b/f2/277bf2c18001c09a9084fbdf34100aff.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/27/7b/f2/277bf2c18001c09a9084fbdf34100aff.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/27/7b/f2/277bf2c18001c09a9084fbdf34100aff.jpg"
+          }
+        }
+      },
+      "has_been_promoted": false,
+      "is_removable": false,
+      "product_tags": [],
+      "pin_metrics": null
+    }
   }
 ]
