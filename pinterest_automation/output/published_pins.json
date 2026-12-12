@@ -38427,5 +38427,60 @@
       "alt_text": "Lustre Espiral: branco ou preto para sua casa?. Duas opções em ambientes diferentes, em metades superior e inferior.",
       "is_owner": true
     }
+  },
+  {
+    "row_id": 22026,
+    "pinterest_id": "930134129320361352",
+    "url": "https://www.pinterest.com/pin/930134129320361352/",
+    "title": "Capacho natalino: um toque festivo na entrada",
+    "published_at": "2026-12-12T22:44:15.744Z",
+    "pin": {
+      "board_id": "930134197981214279",
+      "creative_type": "REGULAR",
+      "board_section_id": null,
+      "is_standard": true,
+      "pin_metrics": null,
+      "is_removable": false,
+      "created_at": "2026-12-12T22:44:15",
+      "parent_pin_id": null,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/19/df/69/19df6970afa104e0dd44212342ad27a1.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/19/df/69/19df6970afa104e0dd44212342ad27a1.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/19/df/69/19df6970afa104e0dd44212342ad27a1.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/19/df/69/19df6970afa104e0dd44212342ad27a1.jpg"
+          }
+        }
+      },
+      "id": "930134129320361352",
+      "title": "Capacho natalino: um toque festivo na entrada",
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "dominant_color": null,
+      "link": "https://chiquehome.com.br/products/tapete-capacho-de-natal-para-entrada-cozinha-banheiro-merry-christmas-liso?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_07&utm_content=pin_22026",
+      "alt_text": "Capacho natalino: um toque festivo na entrada. Foto Shopify com cenário estendido para formato vertical.",
+      "description": "O capacho natalino combina fundo escuro e motivos festivos para dar boas-vindas em dezembro. Encontre sua decoração de Natal na Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Natal #Decoracao #Brasil",
+      "has_been_promoted": false,
+      "product_tags": [],
+      "is_product": false,
+      "is_owner": true
+    }
   }
 ]
