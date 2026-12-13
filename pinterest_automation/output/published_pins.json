@@ -38867,5 +38867,60 @@
       "creative_type": "REGULAR",
       "dominant_color": null
     }
+  },
+  {
+    "row_id": 22034,
+    "pinterest_id": "930134129320385364",
+    "url": "https://www.pinterest.com/pin/930134129320385364/",
+    "title": "Relógio Valentino branco e rosado para decorar",
+    "published_at": "2026-12-13T18:32:26.129Z",
+    "pin": {
+      "id": "930134129320385364",
+      "is_owner": true,
+      "created_at": "2026-12-13T18:32:25",
+      "board_id": "930134197981214276",
+      "creative_type": "REGULAR",
+      "alt_text": "Relógio Valentino branco e rosado para decorar. Fotografia oficial da Chique Home.",
+      "product_tags": [],
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/89/60/f4/8960f41a2c5662dd2e0551107feb13b1.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/89/60/f4/8960f41a2c5662dd2e0551107feb13b1.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/89/60/f4/8960f41a2c5662dd2e0551107feb13b1.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/89/60/f4/8960f41a2c5662dd2e0551107feb13b1.jpg"
+          }
+        }
+      },
+      "title": "Relógio Valentino branco e rosado para decorar",
+      "is_product": false,
+      "pin_metrics": null,
+      "is_removable": false,
+      "has_been_promoted": false,
+      "parent_pin_id": null,
+      "description": "O relógio Valentino branco e rosado acrescenta um detalhe delicado à parede. Inspire-se na combinação com tons suaves e escolha uma composição que tenha a sua personalidade. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #RelogioDeParede #Decoracao #Brasil",
+      "is_standard": true,
+      "board_section_id": null,
+      "dominant_color": null,
+      "link": "https://chiquehome.com.br/products/relogio-de-parede-valentino-white-rose?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_07&utm_content=pin_22034",
+      "board_owner": {
+        "username": "chiquehome"
+      }
+    }
   }
 ]
