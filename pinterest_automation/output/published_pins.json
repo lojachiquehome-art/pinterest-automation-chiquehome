@@ -39747,5 +39747,60 @@
       "description": "A luminária dourada com acionamento por toque cria um ponto de luz sobre a mesa sem ocupar muito espaço. Conheça a seleção da Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Iluminacao #Decoracao #Brasil",
       "is_product": false
     }
+  },
+  {
+    "row_id": 23015,
+    "pinterest_id": "930134129320469269",
+    "url": "https://www.pinterest.com/pin/930134129320469269/",
+    "title": "Luminárias de teto LED em espiral preta e branca",
+    "published_at": "2026-12-16T17:40:46.128Z",
+    "pin": {
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/88/52/ab/8852ab7eaebaecfd74341f8d49d3091f.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/88/52/ab/8852ab7eaebaecfd74341f8d49d3091f.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/88/52/ab/8852ab7eaebaecfd74341f8d49d3091f.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/88/52/ab/8852ab7eaebaecfd74341f8d49d3091f.jpg"
+          }
+        }
+      },
+      "id": "930134129320469269",
+      "board_id": "930134197981214278",
+      "has_been_promoted": false,
+      "is_product": false,
+      "is_owner": true,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "link": "https://chiquehome.com.br/collections/iluminacao?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_14&utm_content=pin_23015",
+      "board_section_id": null,
+      "description": "Compare a espiral preta, que desenha o teto, com a branca, que se integra a uma superfície clara. Conheça a seleção da Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Iluminacao #Decoracao #Brasil",
+      "title": "Luminárias de teto LED em espiral preta e branca",
+      "pin_metrics": null,
+      "is_standard": true,
+      "parent_pin_id": null,
+      "creative_type": "REGULAR",
+      "dominant_color": null,
+      "is_removable": false,
+      "product_tags": [],
+      "created_at": "2026-12-16T17:40:45",
+      "alt_text": "Luminárias de teto LED em espiral preta e branca. Duas opções em ambientes diferentes, em metades superior e inferior."
+    }
   }
 ]
