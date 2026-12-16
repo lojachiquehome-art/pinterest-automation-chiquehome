@@ -39472,5 +39472,60 @@
       "product_tags": [],
       "title": "Porta-retrato de vidro com acabamento prateado"
     }
+  },
+  {
+    "row_id": 23010,
+    "pinterest_id": "930134129320453314",
+    "url": "https://www.pinterest.com/pin/930134129320453314/",
+    "title": "Porta-retratos de madeira em preto e bege",
+    "published_at": "2026-12-16T02:44:25.892Z",
+    "pin": {
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/90/dd/a6/90dda635844779b23e3b4eee9d5dc569.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/90/dd/a6/90dda635844779b23e3b4eee9d5dc569.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/90/dd/a6/90dda635844779b23e3b4eee9d5dc569.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/90/dd/a6/90dda635844779b23e3b4eee9d5dc569.jpg"
+          }
+        }
+      },
+      "link": "https://chiquehome.com.br/collections/decoracao-sala-de-estar?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_14&utm_content=pin_23010",
+      "board_id": "930134197981214271",
+      "parent_pin_id": null,
+      "id": "930134129320453314",
+      "created_at": "2026-12-16T02:44:25",
+      "pin_metrics": null,
+      "dominant_color": null,
+      "is_removable": false,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "creative_type": "REGULAR",
+      "title": "Porta-retratos de madeira em preto e bege",
+      "is_product": false,
+      "description": "Use o porta-retrato preto para criar contraste ou escolha o bege para acompanhar a madeira clara. Conheça a seleção da Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #SalaDeEstar #Decoracao #Brasil",
+      "is_standard": true,
+      "is_owner": true,
+      "has_been_promoted": false,
+      "alt_text": "Porta-retratos de madeira em preto e bege. Duas opções em ambientes diferentes, em metades superior e inferior.",
+      "board_section_id": null,
+      "product_tags": []
+    }
   }
 ]
