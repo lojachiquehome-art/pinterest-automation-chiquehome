@@ -39527,5 +39527,60 @@
       "board_section_id": null,
       "product_tags": []
     }
+  },
+  {
+    "row_id": 23011,
+    "pinterest_id": "930134129320469219",
+    "url": "https://www.pinterest.com/pin/930134129320469219/",
+    "title": "Luminária de mesa LED sem fio recarregável",
+    "published_at": "2026-12-16T17:36:42.397Z",
+    "pin": {
+      "is_removable": false,
+      "product_tags": [],
+      "created_at": "2026-12-16T17:36:42",
+      "alt_text": "Luminária de mesa LED sem fio recarregável. Fotografia oficial da Chique Home.",
+      "creative_type": "REGULAR",
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/62/03/44/62034423d572d7e54ea53fafd4f3f76f.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/62/03/44/62034423d572d7e54ea53fafd4f3f76f.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/62/03/44/62034423d572d7e54ea53fafd4f3f76f.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/62/03/44/62034423d572d7e54ea53fafd4f3f76f.jpg"
+          }
+        }
+      },
+      "is_product": false,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "title": "Luminária de mesa LED sem fio recarregável",
+      "id": "930134129320469219",
+      "description": "Uma luminária sem fio deixa a mesa livre de cabos. Leve a luz do aparador para perto da poltrona ao anoitecer. Conheça a seleção da Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Iluminacao #Decoracao #Brasil",
+      "board_section_id": null,
+      "is_standard": true,
+      "link": "https://chiquehome.com.br/products/luminaria-de-mesa-led-sem-fio-touch-recarregavel-chique-home?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_14&utm_content=pin_23011",
+      "dominant_color": null,
+      "parent_pin_id": null,
+      "pin_metrics": null,
+      "is_owner": true,
+      "has_been_promoted": false,
+      "board_id": "930134197981214278"
+    }
   }
 ]
