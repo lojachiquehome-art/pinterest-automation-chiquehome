@@ -39637,5 +39637,60 @@
       },
       "is_product": false
     }
+  },
+  {
+    "row_id": 23013,
+    "pinterest_id": "930134129320469241",
+    "url": "https://www.pinterest.com/pin/930134129320469241/",
+    "title": "Luminária pendente LED para um canto acolhedor",
+    "published_at": "2026-12-16T17:38:44.262Z",
+    "pin": {
+      "is_standard": true,
+      "has_been_promoted": false,
+      "description": "O pendente LED marca um cantinho da casa com luz. Combine a peça com tons naturais para uma composição tranquila. Conheça a seleção da Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Iluminacao #Decoracao #Brasil",
+      "pin_metrics": null,
+      "creative_type": "REGULAR",
+      "is_removable": false,
+      "created_at": "2026-12-16T17:38:43",
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "link": "https://chiquehome.com.br/products/luminaria-pendente-para-quarto-sala-cozinha-banheiro-led?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_14&utm_content=pin_23013",
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/b7/9b/de/b79bdef2bfde658db22724217b8dc7d5.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/b7/9b/de/b79bdef2bfde658db22724217b8dc7d5.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/b7/9b/de/b79bdef2bfde658db22724217b8dc7d5.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/b7/9b/de/b79bdef2bfde658db22724217b8dc7d5.jpg"
+          }
+        }
+      },
+      "alt_text": "Luminária pendente LED para um canto acolhedor. Ambiente com a frase: Uma pausa à meia-luz.",
+      "board_section_id": null,
+      "is_product": false,
+      "is_owner": true,
+      "parent_pin_id": null,
+      "board_id": "930134197981214278",
+      "title": "Luminária pendente LED para um canto acolhedor",
+      "id": "930134129320469241",
+      "product_tags": [],
+      "dominant_color": null
+    }
   }
 ]
