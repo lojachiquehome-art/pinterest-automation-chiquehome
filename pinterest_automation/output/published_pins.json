@@ -39802,5 +39802,60 @@
       "created_at": "2026-12-16T17:40:45",
       "alt_text": "Luminárias de teto LED em espiral preta e branca. Duas opções em ambientes diferentes, em metades superior e inferior."
     }
+  },
+  {
+    "row_id": 23016,
+    "pinterest_id": "930134129320489814",
+    "url": "https://www.pinterest.com/pin/930134129320489814/",
+    "title": "Guirlanda de Natal de 40 cm com laço vermelho",
+    "published_at": "2026-12-17T13:47:08.309Z",
+    "pin": {
+      "description": "O laço vermelho e os sinos dourados da guirlanda de 40 cm destacam a entrada mesmo em uma porta clara. Conheça o Natal da Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Natal #Decoracao #Brasil",
+      "creative_type": "REGULAR",
+      "parent_pin_id": null,
+      "is_product": false,
+      "is_owner": true,
+      "is_standard": true,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "title": "Guirlanda de Natal de 40 cm com laço vermelho",
+      "is_removable": false,
+      "pin_metrics": null,
+      "created_at": "2026-12-17T13:47:08",
+      "alt_text": "Guirlanda de Natal de 40 cm com laço vermelho. Fotografia oficial da Chique Home.",
+      "dominant_color": null,
+      "board_section_id": null,
+      "product_tags": [],
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/9f/3f/88/9f3f88100af2d6dedea663faa89576d7.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/9f/3f/88/9f3f88100af2d6dedea663faa89576d7.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/9f/3f/88/9f3f88100af2d6dedea663faa89576d7.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/9f/3f/88/9f3f88100af2d6dedea663faa89576d7.jpg"
+          }
+        }
+      },
+      "has_been_promoted": false,
+      "id": "930134129320489814",
+      "board_id": "930134197981214271",
+      "link": "https://chiquehome.com.br/products/guirlanda-de-natal-para-porta-merry-christmas-40cm?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_14&utm_content=pin_23016"
+    }
   }
 ]
