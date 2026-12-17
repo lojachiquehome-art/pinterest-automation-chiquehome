@@ -39912,5 +39912,60 @@
       },
       "board_id": "930134197981214271"
     }
+  },
+  {
+    "row_id": 23018,
+    "pinterest_id": "930134129320489858",
+    "url": "https://www.pinterest.com/pin/930134129320489858/",
+    "title": "Capa de almofada natalina 45 x 45 cm para o sofá",
+    "published_at": "2026-12-17T13:49:10.073Z",
+    "pin": {
+      "is_standard": true,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/cd/45/10/cd4510496a6f2db5796737d5ece85b21.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/cd/45/10/cd4510496a6f2db5796737d5ece85b21.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/cd/45/10/cd4510496a6f2db5796737d5ece85b21.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/cd/45/10/cd4510496a6f2db5796737d5ece85b21.jpg"
+          }
+        }
+      },
+      "board_id": "930134197981214271",
+      "description": "Troque uma capa lisa pela capa de almofada de Natal e repita uma cor da estampa na manta do sofá. Inspire-se com a Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Natal #Decoracao #Brasil",
+      "is_owner": true,
+      "has_been_promoted": false,
+      "link": "https://chiquehome.com.br/products/capa-para-almofada-de-natal-45x45-para-sofa-decorativa?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_14&utm_content=pin_23018",
+      "is_removable": false,
+      "creative_type": "REGULAR",
+      "alt_text": "Capa de almofada natalina 45 x 45 cm para o sofá. Ambiente com a frase: O Natal mora nos detalhes.",
+      "dominant_color": null,
+      "id": "930134129320489858",
+      "board_section_id": null,
+      "created_at": "2026-12-17T13:49:09",
+      "pin_metrics": null,
+      "product_tags": [],
+      "parent_pin_id": null,
+      "is_product": false,
+      "title": "Capa de almofada natalina 45 x 45 cm para o sofá",
+      "board_owner": {
+        "username": "chiquehome"
+      }
+    }
   }
 ]
