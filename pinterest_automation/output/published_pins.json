@@ -40077,5 +40077,60 @@
       "pin_metrics": null,
       "is_removable": false
     }
+  },
+  {
+    "row_id": 23021,
+    "pinterest_id": "930134129320519860",
+    "url": "https://www.pinterest.com/pin/930134129320519860/",
+    "title": "Pote hermético de vidro com tampa de bambu e colher",
+    "published_at": "2026-12-18T13:23:48.898Z",
+    "pin": {
+      "is_product": false,
+      "parent_pin_id": null,
+      "has_been_promoted": false,
+      "board_id": "930134197981214272",
+      "creative_type": "REGULAR",
+      "id": "930134129320519860",
+      "created_at": "2026-12-18T13:23:48",
+      "is_removable": false,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/8e/14/2e/8e142eaf3c60118710dfbf66c2e93f9d.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/8e/14/2e/8e142eaf3c60118710dfbf66c2e93f9d.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/8e/14/2e/8e142eaf3c60118710dfbf66c2e93f9d.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/8e/14/2e/8e142eaf3c60118710dfbf66c2e93f9d.jpg"
+          }
+        }
+      },
+      "is_owner": true,
+      "link": "https://chiquehome.com.br/products/potes-de-vidro-hermeticos-com-tampa-de-bambu-e-colher?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_14&utm_content=pin_23021",
+      "title": "Pote hermético de vidro com tampa de bambu e colher",
+      "description": "Deixe o café à vista no pote de vidro com tampa de bambu. A colher fica junto do pote para facilitar a rotina. Conheça a seleção da Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Cozinha #Organizacao #Brasil",
+      "dominant_color": null,
+      "is_standard": true,
+      "alt_text": "Pote hermético de vidro com tampa de bambu e colher. Fotografia oficial da Chique Home.",
+      "pin_metrics": null,
+      "board_section_id": null,
+      "product_tags": []
+    }
   }
 ]
