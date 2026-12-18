@@ -40132,5 +40132,60 @@
       "board_section_id": null,
       "product_tags": []
     }
+  },
+  {
+    "row_id": 23022,
+    "pinterest_id": "930134129320519882",
+    "url": "https://www.pinterest.com/pin/930134129320519882/",
+    "title": "Bandeja redonda de vime para a cozinha",
+    "published_at": "2026-12-18T13:24:49.854Z",
+    "pin": {
+      "link": "https://chiquehome.com.br/products/bandeja-decorativa-redonda-de-vime-rattan-premium?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_14&utm_content=pin_23022",
+      "board_id": "930134197981214272",
+      "pin_metrics": null,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "board_section_id": null,
+      "title": "Bandeja redonda de vime para a cozinha",
+      "is_product": false,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/fa/57/eb/fa57ebf4efc18ea308ad90cd32678731.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/fa/57/eb/fa57ebf4efc18ea308ad90cd32678731.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/fa/57/eb/fa57ebf4efc18ea308ad90cd32678731.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/fa/57/eb/fa57ebf4efc18ea308ad90cd32678731.jpg"
+          }
+        }
+      },
+      "description": "Use a bandeja de vime para reunir os itens do café e trazer a textura da fibra para a bancada. Conheça a seleção da Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Cozinha #Organizacao #Brasil",
+      "dominant_color": null,
+      "id": "930134129320519882",
+      "creative_type": "REGULAR",
+      "parent_pin_id": null,
+      "is_owner": true,
+      "is_removable": false,
+      "alt_text": "Bandeja redonda de vime para a cozinha. Produto em novo ambiente.",
+      "has_been_promoted": false,
+      "created_at": "2026-12-18T13:24:49",
+      "is_standard": true,
+      "product_tags": []
+    }
   }
 ]
