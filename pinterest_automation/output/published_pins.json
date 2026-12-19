@@ -40572,5 +40572,60 @@
       "is_removable": false,
       "is_product": false
     }
+  },
+  {
+    "row_id": 23030,
+    "pinterest_id": "930134129320550229",
+    "url": "https://www.pinterest.com/pin/930134129320550229/",
+    "title": "Despertadores triangulares em marrom e branco",
+    "published_at": "2026-12-19T12:51:10.811Z",
+    "pin": {
+      "is_standard": true,
+      "link": "https://chiquehome.com.br/collections/decoracao-para-quarto?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_14&utm_content=pin_23030",
+      "title": "Despertadores triangulares em marrom e branco",
+      "is_product": false,
+      "id": "930134129320550229",
+      "is_owner": true,
+      "product_tags": [],
+      "has_been_promoted": false,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/63/48/d7/6348d742fbaa62e9256573a8e84c805f.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/63/48/d7/6348d742fbaa62e9256573a8e84c805f.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/63/48/d7/6348d742fbaa62e9256573a8e84c805f.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/63/48/d7/6348d742fbaa62e9256573a8e84c805f.jpg"
+          }
+        }
+      },
+      "dominant_color": null,
+      "description": "Compare o desenho triangular dos dois despertadores e escolha entre o marrom e o branco para a cabeceira. Conheça a seleção da Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #QuartoDecorado #Decoracao #Brasil",
+      "is_removable": false,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "created_at": "2026-12-19T12:51:10",
+      "parent_pin_id": null,
+      "creative_type": "REGULAR",
+      "board_id": "930134197981214292",
+      "pin_metrics": null,
+      "alt_text": "Despertadores triangulares em marrom e branco. Duas opções em ambientes diferentes, em metades superior e inferior.",
+      "board_section_id": null
+    }
   }
 ]
