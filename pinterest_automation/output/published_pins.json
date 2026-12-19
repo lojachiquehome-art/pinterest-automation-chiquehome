@@ -40407,5 +40407,60 @@
       "board_section_id": null,
       "is_removable": false
     }
+  },
+  {
+    "row_id": 23027,
+    "pinterest_id": "930134129320550122",
+    "url": "https://www.pinterest.com/pin/930134129320550122/",
+    "title": "Relógio despertador LED com carregador sem fio 3 em 1",
+    "published_at": "2026-12-19T12:48:07.935Z",
+    "pin": {
+      "alt_text": "Relógio despertador LED com carregador sem fio 3 em 1. Produto em novo ambiente.",
+      "dominant_color": null,
+      "parent_pin_id": null,
+      "is_standard": true,
+      "has_been_promoted": false,
+      "board_section_id": null,
+      "is_product": false,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/cf/d4/b8/cfd4b8ec744a8d67499f19c299f3d443.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/cf/d4/b8/cfd4b8ec744a8d67499f19c299f3d443.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/cf/d4/b8/cfd4b8ec744a8d67499f19c299f3d443.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/cf/d4/b8/cfd4b8ec744a8d67499f19c299f3d443.jpg"
+          }
+        }
+      },
+      "pin_metrics": null,
+      "created_at": "2026-12-19T12:48:07",
+      "is_owner": true,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "creative_type": "REGULAR",
+      "board_id": "930134197981214292",
+      "id": "930134129320550122",
+      "description": "Reúna relógio, despertador e carregador sem fio em uma peça para organizar a cabeceira. Conheça a seleção da Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #QuartoDecorado #Decoracao #Brasil",
+      "link": "https://chiquehome.com.br/products/relogio-de-mesa-digital-despertador-e-carregador-sem-fio-led-moderno-3-em-1?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_14&utm_content=pin_23027",
+      "product_tags": [],
+      "title": "Relógio despertador LED com carregador sem fio 3 em 1",
+      "is_removable": false
+    }
   }
 ]
