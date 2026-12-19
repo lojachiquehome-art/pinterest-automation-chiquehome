@@ -40352,5 +40352,60 @@
       "pin_metrics": null,
       "alt_text": "Jogos americanos redondos de tecido para a mesa. Duas opções em ambientes diferentes, em metades superior e inferior."
     }
+  },
+  {
+    "row_id": 23026,
+    "pinterest_id": "930134129320550092",
+    "url": "https://www.pinterest.com/pin/930134129320550092/",
+    "title": "Despertador digital mini bege para a cabeceira",
+    "published_at": "2026-12-19T12:47:06.795Z",
+    "pin": {
+      "pin_metrics": null,
+      "product_tags": [],
+      "id": "930134129320550092",
+      "title": "Despertador digital mini bege para a cabeceira",
+      "description": "O despertador mini bege deixa espaço para o livro e os óculos na mesa de cabeceira. Conheça a seleção da Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #QuartoDecorado #Decoracao #Brasil",
+      "dominant_color": null,
+      "creative_type": "REGULAR",
+      "board_id": "930134197981214292",
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/01/05/83/0105839e156117c512f2f19293878486.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/01/05/83/0105839e156117c512f2f19293878486.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/01/05/83/0105839e156117c512f2f19293878486.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/01/05/83/0105839e156117c512f2f19293878486.jpg"
+          }
+        }
+      },
+      "is_product": false,
+      "link": "https://chiquehome.com.br/products/relogio-de-mesa-digital-despertador-mini-bege?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_14&utm_content=pin_23026",
+      "is_owner": true,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "parent_pin_id": null,
+      "is_standard": true,
+      "has_been_promoted": false,
+      "alt_text": "Despertador digital mini bege para a cabeceira. Fotografia oficial da Chique Home.",
+      "created_at": "2026-12-19T12:47:06",
+      "board_section_id": null,
+      "is_removable": false
+    }
   }
 ]
