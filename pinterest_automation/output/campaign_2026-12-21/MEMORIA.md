@@ -1,0 +1,8 @@
+
+
+## Prévia de 21 a 27/12/2026 para aprovação
+Usuário escolheu trocar Natal por outra coleção. Semana sem Natal, quadros em 23/12 e mesa posta em 24/12. 35 pins 24001–24035, cinco por dia das 09:30 às 09:34 em Brasília. 42 produtos disponíveis fora das cinco campanhas 16/11 a 14/12. Validação sem erros, títulos até 59 e descrições até 348 caracteres. Fotos 24006, 24009 e 24019 com extensão de cenário. Pequena variação de estampa em 24018. Fontes finais pinterest_automation/output/preview-2026-12-21/manifest.json, review.json e index.html. Ainda sem aprovação e sem aplicação no GitHub. Semana anterior 35/35 verificada, com início atrasado nos sete dias.
+
+
+### Campanha 21–27/12/2026 aprovada e aplicada em 20/12
+Aprovação explícita: “Ficou perfeita, prévia aprovada! Pode aplicar no GitHub para começar amanhã dia 21/12, 5 pins por dia até domingo dia 27/12, das 9h30 às 9h34.” Commit cbab3cde209458683d688acbe03f9d8cafc49c55 — https://github.com/lojachiquehome-art/pinterest-automation-chiquehome/commit/cbab3cde209458683d688acbe03f9d8cafc49c55. 35 pins 24001–24035, cinco/dia 21–27/12,09:30,09:31,09:32,09:33,09:34 America/Sao_Paulo. Sem Natal conforme escolha do usuário. 42 produtos distintos fora das cinco campanhas de 16/11 a 14/12. 35 imagens e metadados remotos conferidos; sete simulações diárias passaram; histórico anterior preservado; workflow ativo; autenticação real Pinterest chiquehome HTTP200. Correção de mínimo60s entre pins mantida; GitHubcron pode atrasar início. Nenhum pin disparado antecipadamente. Esta seção substitui os estados anteriores de aprovação pendente. Fontes finais:pinterest_automation/output/preview-2026-12-21/manifest.json e review.json. Ver staged-validation.json,auth-validation.json e github-publication-receipt.json.

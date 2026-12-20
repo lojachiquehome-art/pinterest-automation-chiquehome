@@ -1,0 +1,19 @@
+{
+  "checkedAt": "2026-12-20T18:16:37.359Z",
+  "weeks": [
+    "2026-11-16",
+    "2026-11-23",
+    "2026-11-30",
+    "2026-12-07",
+    "2026-12-14"
+  ],
+  "matchingRules": [
+    "Shopify ID",
+    "handle",
+    "normalized original title"
+  ],
+  "distinctProducts": 42,
+  "outsidePreviousFive": 42,
+  "authorizedReturns": [],
+  "unauthorized": []
+}
