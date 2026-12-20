@@ -40682,5 +40682,60 @@
       },
       "id": "930134129320582985"
     }
+  },
+  {
+    "row_id": 23032,
+    "pinterest_id": "930134129320583005",
+    "url": "https://www.pinterest.com/pin/930134129320583005/",
+    "title": "Relógio de parede Cremona em tom creme e madeira",
+    "published_at": "2026-12-20T12:53:53.792Z",
+    "pin": {
+      "parent_pin_id": null,
+      "creative_type": "REGULAR",
+      "pin_metrics": null,
+      "link": "https://chiquehome.com.br/products/relogio-de-parede-para-cozinha-sala-decorativo-em-madeira-refinado?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_14&utm_content=pin_23032",
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/b3/a3/32/b3a3329375eb7146cb32004749e4a14d.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/b3/a3/32/b3a3329375eb7146cb32004749e4a14d.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/b3/a3/32/b3a3329375eb7146cb32004749e4a14d.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/b3/a3/32/b3a3329375eb7146cb32004749e4a14d.jpg"
+          }
+        }
+      },
+      "board_section_id": null,
+      "created_at": "2026-12-20T12:53:53",
+      "description": "Combine o relógio Cremona com a madeira dos móveis para repetir os tons da decoração na parede. Conheça a seleção da Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #RelogioDeParede #Decoracao #Brasil",
+      "dominant_color": null,
+      "board_id": "930134197981214276",
+      "is_removable": false,
+      "id": "930134129320583005",
+      "has_been_promoted": false,
+      "is_owner": true,
+      "product_tags": [],
+      "is_standard": true,
+      "alt_text": "Relógio de parede Cremona em tom creme e madeira. Produto em novo ambiente.",
+      "title": "Relógio de parede Cremona em tom creme e madeira",
+      "is_product": false
+    }
   }
 ]
