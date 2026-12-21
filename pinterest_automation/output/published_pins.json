@@ -41012,5 +41012,60 @@
       "id": "930134129320620939",
       "product_tags": []
     }
+  },
+  {
+    "row_id": 24003,
+    "pinterest_id": "930134129320620954",
+    "url": "https://www.pinterest.com/pin/930134129320620954/",
+    "title": "Escultura O Leitor para o canto de leitura",
+    "published_at": "2026-12-21T16:16:45.439Z",
+    "pin": {
+      "pin_metrics": null,
+      "board_id": "930134197981214271",
+      "id": "930134129320620954",
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/59/dc/22/59dc226de23c32bdce1bff0143ac2bf8.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/59/dc/22/59dc226de23c32bdce1bff0143ac2bf8.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/59/dc/22/59dc226de23c32bdce1bff0143ac2bf8.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/59/dc/22/59dc226de23c32bdce1bff0143ac2bf8.jpg"
+          }
+        }
+      },
+      "description": "Entre a poltrona e a estante, a escultura O Leitor dá identidade ao cantinho de quem gosta de passar a tarde com um livro. Explore a coleção da Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #SalaDeEstar #Decoracao #Brasil",
+      "link": "https://chiquehome.com.br/products/escultura-decorativa-o-leitor-estatueta-decoracao-para-sala?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_21&utm_content=pin_24003",
+      "is_product": false,
+      "is_standard": true,
+      "creative_type": "REGULAR",
+      "has_been_promoted": false,
+      "product_tags": [],
+      "parent_pin_id": null,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "board_section_id": null,
+      "alt_text": "Escultura O Leitor para o canto de leitura. Ambiente com a frase: Um lugar para ler.",
+      "dominant_color": null,
+      "is_removable": false,
+      "is_owner": true,
+      "title": "Escultura O Leitor para o canto de leitura",
+      "created_at": "2026-12-21T16:16:45"
+    }
   }
 ]
