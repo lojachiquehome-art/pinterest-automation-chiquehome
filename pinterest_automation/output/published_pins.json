@@ -40902,5 +40902,60 @@
       "alt_text": "Relógios de parede Bellagio azul e branco. Duas opções em ambientes diferentes, em metades superior e inferior.",
       "description": "O Bellagio azul cria um ponto de cor. O branco acompanha uma parede neutra. Veja os dois em ambientes diferentes. Conheça a seleção da Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #RelogioDeParede #Decoracao #Brasil"
     }
+  },
+  {
+    "row_id": 24001,
+    "pinterest_id": "930134129320620910",
+    "url": "https://www.pinterest.com/pin/930134129320620910/",
+    "title": "Vaso branco de estilo nórdico para mesa",
+    "published_at": "2026-12-21T16:14:43.394Z",
+    "pin": {
+      "has_been_promoted": false,
+      "parent_pin_id": null,
+      "is_product": false,
+      "title": "Vaso branco de estilo nórdico para mesa",
+      "product_tags": [],
+      "is_owner": true,
+      "dominant_color": null,
+      "pin_metrics": null,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/fc/0a/2d/fc0a2db0216e7ef71d63d3265e64c13f.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/fc/0a/2d/fc0a2db0216e7ef71d63d3265e64c13f.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/fc/0a/2d/fc0a2db0216e7ef71d63d3265e64c13f.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/fc/0a/2d/fc0a2db0216e7ef71d63d3265e64c13f.jpg"
+          }
+        }
+      },
+      "board_id": "930134197981214271",
+      "alt_text": "Vaso branco de estilo nórdico para mesa. Fotografia oficial da Chique Home.",
+      "is_standard": true,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "board_section_id": null,
+      "creative_type": "REGULAR",
+      "created_at": "2026-12-21T16:14:42",
+      "description": "As curvas do vaso branco ganham relevo perto da janela. Deixe um pouco de espaço ao redor para destacar o desenho da peça. Conheça a peça na Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #SalaDeEstar #Decoracao #Brasil",
+      "id": "930134129320620910",
+      "link": "https://chiquehome.com.br/products/vaso-decorativo-para-sala-de-flor-nordic-para-mesa-decoracao?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_21&utm_content=pin_24001",
+      "is_removable": false
+    }
   }
 ]
