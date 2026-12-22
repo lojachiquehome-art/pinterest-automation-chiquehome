@@ -41342,5 +41342,60 @@
       },
       "created_at": "2026-12-22T14:40:34"
     }
+  },
+  {
+    "row_id": 24009,
+    "pinterest_id": "930134129320652239",
+    "url": "https://www.pinterest.com/pin/930134129320652239/",
+    "title": "Porta-papel higiênico preto com apoio de parede",
+    "published_at": "2026-12-22T14:41:36.180Z",
+    "pin": {
+      "description": "A papeleira preta reúne o rolo e uma pequena área de apoio. Uma ideia para aproveitar a parede ao lado do vaso sanitário. Confira as opções da Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Banheiro #Organizacao #Brasil",
+      "pin_metrics": null,
+      "is_removable": false,
+      "creative_type": "REGULAR",
+      "product_tags": [],
+      "board_id": "930134197981214275",
+      "is_owner": true,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/f1/7a/bd/f17abd04ac5f91f68e32020e513bfd8a.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/f1/7a/bd/f17abd04ac5f91f68e32020e513bfd8a.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/f1/7a/bd/f17abd04ac5f91f68e32020e513bfd8a.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/f1/7a/bd/f17abd04ac5f91f68e32020e513bfd8a.jpg"
+          }
+        }
+      },
+      "dominant_color": null,
+      "title": "Porta-papel higiênico preto com apoio de parede",
+      "link": "https://chiquehome.com.br/products/porta-papel-higienico-de-parede-moderno-estilo-a-preto?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_21&utm_content=pin_24009",
+      "is_product": false,
+      "is_standard": true,
+      "has_been_promoted": false,
+      "board_section_id": null,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "created_at": "2026-12-22T14:41:35",
+      "alt_text": "Porta-papel higiênico preto com apoio de parede. Foto Shopify com cenário estendido.",
+      "id": "930134129320652239",
+      "parent_pin_id": null
+    }
   }
 ]
