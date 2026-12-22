@@ -41397,5 +41397,60 @@
       "id": "930134129320652239",
       "parent_pin_id": null
     }
+  },
+  {
+    "row_id": 24010,
+    "pinterest_id": "930134129320652256",
+    "url": "https://www.pinterest.com/pin/930134129320652256/",
+    "title": "Porta-escovas com tampa para banheiro e viagem",
+    "published_at": "2026-12-22T14:42:37.171Z",
+    "pin": {
+      "is_product": false,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "parent_pin_id": null,
+      "alt_text": "Porta-escovas com tampa para banheiro e viagem. Duas opções em ambientes diferentes, em metades superior e inferior.",
+      "link": "https://chiquehome.com.br/collections/banheiro?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_21&utm_content=pin_24010",
+      "board_id": "930134197981214275",
+      "has_been_promoted": false,
+      "is_removable": false,
+      "is_standard": true,
+      "is_owner": true,
+      "created_at": "2026-12-22T14:42:36",
+      "creative_type": "REGULAR",
+      "dominant_color": null,
+      "description": "Compare dois modelos com tampa para organizar escovas de dentes. Um fica à mão na bancada e o outro pode acompanhar a nécessaire. Compare os modelos na Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Banheiro #Organizacao #Brasil",
+      "pin_metrics": null,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/ad/64/d0/ad64d0c297407cfa3e91c20d4f4cfd06.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/ad/64/d0/ad64d0c297407cfa3e91c20d4f4cfd06.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/ad/64/d0/ad64d0c297407cfa3e91c20d4f4cfd06.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/ad/64/d0/ad64d0c297407cfa3e91c20d4f4cfd06.jpg"
+          }
+        }
+      },
+      "id": "930134129320652256",
+      "title": "Porta-escovas com tampa para banheiro e viagem",
+      "board_section_id": null,
+      "product_tags": []
+    }
   }
 ]
