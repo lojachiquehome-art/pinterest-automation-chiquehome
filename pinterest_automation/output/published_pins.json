@@ -41287,5 +41287,60 @@
       "has_been_promoted": false,
       "creative_type": "REGULAR"
     }
+  },
+  {
+    "row_id": 24008,
+    "pinterest_id": "930134129320652222",
+    "url": "https://www.pinterest.com/pin/930134129320652222/",
+    "title": "Bandeja redonda para organizar a bancada do banheiro",
+    "published_at": "2026-12-22T14:40:35.068Z",
+    "pin": {
+      "pin_metrics": null,
+      "title": "Bandeja redonda para organizar a bancada do banheiro",
+      "alt_text": "Bandeja redonda para organizar a bancada do banheiro. Ambiente com a frase: Bancada em equilíbrio.",
+      "is_removable": false,
+      "dominant_color": null,
+      "is_owner": true,
+      "has_been_promoted": false,
+      "is_product": false,
+      "creative_type": "REGULAR",
+      "product_tags": [],
+      "parent_pin_id": null,
+      "link": "https://chiquehome.com.br/products/bandeja-decorativa-para-banheiro-organizadora-redonda-decoracao?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_21&utm_content=pin_24008",
+      "board_section_id": null,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/8a/ab/3d/8aab3d8fb481ba61b9fee03fcac15d27.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/8a/ab/3d/8aab3d8fb481ba61b9fee03fcac15d27.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/8a/ab/3d/8aab3d8fb481ba61b9fee03fcac15d27.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/8a/ab/3d/8aab3d8fb481ba61b9fee03fcac15d27.jpg"
+          }
+        }
+      },
+      "description": "Agrupe os frascos na bandeja redonda e deixe a área da cuba livre. A borda canelada e os pés dourados dão acabamento ao conjunto. Explore a coleção da Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Banheiro #Organizacao #Brasil",
+      "board_id": "930134197981214275",
+      "id": "930134129320652222",
+      "is_standard": true,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "created_at": "2026-12-22T14:40:34"
+    }
   }
 ]
