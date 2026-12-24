@@ -41782,5 +41782,60 @@
       "is_standard": true,
       "product_tags": []
     }
+  },
+  {
+    "row_id": 24017,
+    "pinterest_id": "930134129320714711",
+    "url": "https://www.pinterest.com/pin/930134129320714711/",
+    "title": "Faqueiro de inox com 24 peças para a mesa posta",
+    "published_at": "2026-12-24T14:23:58.205Z",
+    "pin": {
+      "title": "Faqueiro de inox com 24 peças para a mesa posta",
+      "is_standard": true,
+      "pin_metrics": null,
+      "is_product": false,
+      "board_id": "930134197981214279",
+      "has_been_promoted": false,
+      "id": "930134129320714711",
+      "dominant_color": null,
+      "product_tags": [],
+      "link": "https://chiquehome.com.br/products/jogo-de-talheres-faqueiro-em-inox-completo-24-pecas-decoracao-cozinha?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_21&utm_content=pin_24017",
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "parent_pin_id": null,
+      "creative_type": "REGULAR",
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/97/09/cc/9709cc2b805945fc05fd2aabd0f98f69.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/97/09/cc/9709cc2b805945fc05fd2aabd0f98f69.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/97/09/cc/9709cc2b805945fc05fd2aabd0f98f69.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/97/09/cc/9709cc2b805945fc05fd2aabd0f98f69.jpg"
+          }
+        }
+      },
+      "alt_text": "Faqueiro de inox com 24 peças para a mesa posta. Produto em novo ambiente.",
+      "description": "Escolha uma louça de cor lisa para destacar o acabamento dos talheres. Veja como o faqueiro de inox de 24 peças compõe a mesa. Veja os detalhes na Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #MesaPosta #SalaDeJantar #Brasil",
+      "is_removable": false,
+      "created_at": "2026-12-24T14:23:57",
+      "is_owner": true,
+      "board_section_id": null
+    }
   }
 ]
