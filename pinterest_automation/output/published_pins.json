@@ -41892,5 +41892,60 @@
         "username": "chiquehome"
       }
     }
+  },
+  {
+    "row_id": 24019,
+    "pinterest_id": "930134129320714748",
+    "url": "https://www.pinterest.com/pin/930134129320714748/",
+    "title": "Potes de vidro com tampa de bambu para a cozinha",
+    "published_at": "2026-12-24T14:25:59.841Z",
+    "pin": {
+      "is_owner": true,
+      "is_product": false,
+      "is_standard": true,
+      "product_tags": [],
+      "title": "Potes de vidro com tampa de bambu para a cozinha",
+      "parent_pin_id": null,
+      "board_id": "930134197981214279",
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/06/c8/76/06c876612eaf616b05f60c83847dc7d7.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/06/c8/76/06c876612eaf616b05f60c83847dc7d7.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/06/c8/76/06c876612eaf616b05f60c83847dc7d7.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/06/c8/76/06c876612eaf616b05f60c83847dc7d7.jpg"
+          }
+        }
+      },
+      "created_at": "2026-12-24T14:25:59",
+      "dominant_color": null,
+      "is_removable": false,
+      "link": "https://chiquehome.com.br/products/pote-de-vidro-com-tampa-de-bambu-decoracao-para-cozinha?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_21&utm_content=pin_24019",
+      "has_been_promoted": false,
+      "creative_type": "REGULAR",
+      "id": "930134129320714748",
+      "description": "Alinhe os potes de vidro por altura e deixe os ingredientes de uso frequente na frente. As tampas de bambu dão unidade à composição. Confira as opções da Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #MesaPosta #SalaDeJantar #Brasil",
+      "alt_text": "Potes de vidro com tampa de bambu para a cozinha. Foto Shopify com cenário estendido.",
+      "pin_metrics": null,
+      "board_section_id": null
+    }
   }
 ]
