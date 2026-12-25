@@ -42167,5 +42167,60 @@
         "username": "chiquehome"
       }
     }
+  },
+  {
+    "row_id": 24024,
+    "pinterest_id": "930134129320741917",
+    "url": "https://www.pinterest.com/pin/930134129320741917/",
+    "title": "Relógio digital branco para a mesa de cabeceira",
+    "published_at": "2026-12-25T14:22:00.239Z",
+    "pin": {
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/01/f4/db/01f4db09400a78beacdd9581a8d91b71.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/01/f4/db/01f4db09400a78beacdd9581a8d91b71.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/01/f4/db/01f4db09400a78beacdd9581a8d91b71.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/01/f4/db/01f4db09400a78beacdd9581a8d91b71.jpg"
+          }
+        }
+      },
+      "is_owner": true,
+      "title": "Relógio digital branco para a mesa de cabeceira",
+      "description": "O despertador branco ganha destaque sobre uma mesa de madeira. Posicione o visor de frente para a cama para consultar as horas ao acordar. Confira as opções da Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #QuartoDecorado #Decoracao #Brasil",
+      "is_removable": false,
+      "dominant_color": null,
+      "creative_type": "REGULAR",
+      "pin_metrics": null,
+      "product_tags": [],
+      "board_id": "930134197981214292",
+      "board_section_id": null,
+      "is_product": false,
+      "id": "930134129320741917",
+      "link": "https://chiquehome.com.br/products/relogio-de-mesa-digital-despertador-cabeceira-branco?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_21&utm_content=pin_24024",
+      "alt_text": "Relógio digital branco para a mesa de cabeceira. Fotografia oficial da Chique Home.",
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "is_standard": true,
+      "has_been_promoted": false,
+      "created_at": "2026-12-25T14:21:59",
+      "parent_pin_id": null
+    }
   }
 ]
