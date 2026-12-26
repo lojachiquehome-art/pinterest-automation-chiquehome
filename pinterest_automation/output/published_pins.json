@@ -42387,5 +42387,60 @@
       },
       "is_standard": true
     }
+  },
+  {
+    "row_id": 24028,
+    "pinterest_id": "930134129320771671",
+    "url": "https://www.pinterest.com/pin/930134129320771671/",
+    "title": "Conjunto de sete utensílios de madeira para a cozinha",
+    "published_at": "2026-12-26T13:46:26.267Z",
+    "pin": {
+      "alt_text": "Conjunto de sete utensílios de madeira para a cozinha. Ambiente com a frase: Do preparo à mesa.",
+      "product_tags": [],
+      "is_product": false,
+      "pin_metrics": null,
+      "title": "Conjunto de sete utensílios de madeira para a cozinha",
+      "has_been_promoted": false,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "description": "Deixe os utensílios de madeira mais usados perto da área de preparo e agrupe as peças por função. Veja o conjunto de sete peças. Explore a coleção da Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Cozinha #Organizacao #Brasil",
+      "id": "930134129320771671",
+      "creative_type": "REGULAR",
+      "parent_pin_id": null,
+      "is_standard": true,
+      "board_id": "930134197981214272",
+      "is_removable": false,
+      "is_owner": true,
+      "dominant_color": null,
+      "created_at": "2026-12-26T13:46:25",
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/2c/f7/3b/2cf73b1fd37b0f53fc7c728ce1acb779.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/2c/f7/3b/2cf73b1fd37b0f53fc7c728ce1acb779.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/2c/f7/3b/2cf73b1fd37b0f53fc7c728ce1acb779.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/2c/f7/3b/2cf73b1fd37b0f53fc7c728ce1acb779.jpg"
+          }
+        }
+      },
+      "board_section_id": null,
+      "link": "https://chiquehome.com.br/products/kit-utensilios-de-cozinha-de-madeira-antiaderente-7-pecas?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_21&utm_content=pin_24028"
+    }
   }
 ]
