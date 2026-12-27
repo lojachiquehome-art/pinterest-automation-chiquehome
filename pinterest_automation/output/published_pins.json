@@ -42607,5 +42607,60 @@
       },
       "parent_pin_id": null
     }
+  },
+  {
+    "row_id": 24032,
+    "pinterest_id": "930134129320804870",
+    "url": "https://www.pinterest.com/pin/930134129320804870/",
+    "title": "Relógio digital de parede com detalhes em laranja",
+    "published_at": "2026-12-27T14:00:13.868Z",
+    "pin": {
+      "is_owner": true,
+      "creative_type": "REGULAR",
+      "title": "Relógio digital de parede com detalhes em laranja",
+      "id": "930134129320804870",
+      "link": "https://chiquehome.com.br/products/relogio-digital-de-parede-decorativo-moderno-laranja?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_21&utm_content=pin_24032",
+      "is_product": false,
+      "description": "Os detalhes em laranja se destacam no visor escuro. Instale o relógio digital em uma parede livre de reflexos para facilitar a leitura. Veja os detalhes na Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Relogios #Decoracao #Brasil",
+      "created_at": "2026-12-27T14:00:13",
+      "pin_metrics": null,
+      "is_removable": false,
+      "is_standard": true,
+      "alt_text": "Relógio digital de parede com detalhes em laranja. Produto em novo ambiente.",
+      "dominant_color": null,
+      "parent_pin_id": null,
+      "has_been_promoted": false,
+      "board_section_id": null,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "product_tags": [],
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/93/9e/2b/939e2bc2f3ac8b374a70377251607541.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/93/9e/2b/939e2bc2f3ac8b374a70377251607541.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/93/9e/2b/939e2bc2f3ac8b374a70377251607541.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/93/9e/2b/939e2bc2f3ac8b374a70377251607541.jpg"
+          }
+        }
+      },
+      "board_id": "930134197981214276"
+    }
   }
 ]
