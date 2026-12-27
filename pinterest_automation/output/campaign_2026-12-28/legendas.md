@@ -1,6 +1,6 @@
 # Pinterest Chique Home — 28/12/2026 a 03/01/2027
 
-Prévia para aprovação. Ainda não aplicada ao GitHub. Horário: America/Sao_Paulo.
+Prévia aprovada e aplicada ao GitHub. Horário: America/Sao_Paulo.
 
 ## 2026-12-28 · 09:30 · Pin 25001
 

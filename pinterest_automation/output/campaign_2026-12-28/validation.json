@@ -13,6 +13,7 @@
   "errors": [],
   "maxTitle": 60,
   "maxDescription": 366,
-  "publication": "preparing_github",
-  "approval": "approved"
+  "publication": "applied_to_github",
+  "approval": "approved",
+  "commit": "6e962eb0b65139f88f4d2a306a34b1a36d9e60be"
 }
