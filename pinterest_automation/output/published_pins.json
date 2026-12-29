@@ -43322,5 +43322,60 @@
       "parent_pin_id": null,
       "is_product": false
     }
+  },
+  {
+    "row_id": 25010,
+    "pinterest_id": "930134129320875378",
+    "url": "https://www.pinterest.com/pin/930134129320875378/",
+    "title": "Porta-escovas de dentes com tampa para casa e viagem",
+    "published_at": "2026-12-29T15:31:51.703Z",
+    "pin": {
+      "pin_metrics": null,
+      "is_standard": true,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "parent_pin_id": null,
+      "is_removable": false,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/44/f9/2d/44f92d0b98f3aa8368c8d42bc64bc40a.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/44/f9/2d/44f92d0b98f3aa8368c8d42bc64bc40a.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/44/f9/2d/44f92d0b98f3aa8368c8d42bc64bc40a.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/44/f9/2d/44f92d0b98f3aa8368c8d42bc64bc40a.jpg"
+          }
+        }
+      },
+      "is_product": false,
+      "dominant_color": null,
+      "product_tags": [],
+      "created_at": "2026-12-29T15:31:51",
+      "id": "930134129320875378",
+      "is_owner": true,
+      "title": "Porta-escovas de dentes com tampa para casa e viagem",
+      "board_section_id": null,
+      "has_been_promoted": false,
+      "board_id": "930134197981214275",
+      "creative_type": "REGULAR",
+      "description": "Prefere um porta-escovas com divisórias ou um estojo alongado? Veja dois modelos com tampa e escolha o formato que cabe melhor na bancada ou na bolsa de viagem. Confira na Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Banheiro #Organizacao #Brasil",
+      "link": "https://chiquehome.com.br/collections/banheiro?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_28&utm_content=pin_25010",
+      "alt_text": "Porta-escovas de dentes com tampa para casa e viagem. Duas opções em ambientes diferentes, em metades superior e inferior."
+    }
   }
 ]
