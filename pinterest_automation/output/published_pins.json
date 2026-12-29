@@ -43102,5 +43102,60 @@
       "is_product": false,
       "title": "Esculturas de casal para uma sala acolhedora"
     }
+  },
+  {
+    "row_id": 25006,
+    "pinterest_id": "930134129320875282",
+    "url": "https://www.pinterest.com/pin/930134129320875282/",
+    "title": "Tapete branco antiderrapante para a saída do banho",
+    "published_at": "2026-12-29T15:27:47.551Z",
+    "pin": {
+      "description": "O relevo em forma de seixos dá textura ao tapete branco de banheiro. Na saída do banho, o tom claro combina com a pedra da bancada e com toalhas de algodão. Confira na Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Banheiro #Organizacao #Brasil",
+      "creative_type": "REGULAR",
+      "board_id": "930134197981214275",
+      "parent_pin_id": null,
+      "has_been_promoted": false,
+      "title": "Tapete branco antiderrapante para a saída do banho",
+      "board_section_id": null,
+      "pin_metrics": null,
+      "dominant_color": null,
+      "created_at": "2026-12-29T15:27:47",
+      "link": "https://chiquehome.com.br/products/tapete-para-banheiro-antiderrapante-box-banho-chique-branco?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_28&utm_content=pin_25006",
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/a5/aa/9a/a5aa9af2403d809c75824b0e19adfaea.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/a5/aa/9a/a5aa9af2403d809c75824b0e19adfaea.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/a5/aa/9a/a5aa9af2403d809c75824b0e19adfaea.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/a5/aa/9a/a5aa9af2403d809c75824b0e19adfaea.jpg"
+          }
+        }
+      },
+      "is_product": false,
+      "alt_text": "Tapete branco antiderrapante para a saída do banho. Foto Shopify com cenário estendido.",
+      "is_owner": true,
+      "id": "930134129320875282",
+      "is_removable": false,
+      "is_standard": true,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "product_tags": []
+    }
   }
 ]
