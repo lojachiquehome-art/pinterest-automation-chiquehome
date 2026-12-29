@@ -43212,5 +43212,60 @@
         }
       }
     }
+  },
+  {
+    "row_id": 25008,
+    "pinterest_id": "930134129320875338",
+    "url": "https://www.pinterest.com/pin/930134129320875338/",
+    "title": "Bandeja espelhada para a bancada do banheiro",
+    "published_at": "2026-12-29T15:29:49.732Z",
+    "pin": {
+      "product_tags": [],
+      "dominant_color": null,
+      "title": "Bandeja espelhada para a bancada do banheiro",
+      "created_at": "2026-12-29T15:29:49",
+      "parent_pin_id": null,
+      "board_section_id": null,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/fa/79/31/fa7931df017cd7dda9a66a3379ac1dde.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/fa/79/31/fa7931df017cd7dda9a66a3379ac1dde.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/fa/79/31/fa7931df017cd7dda9a66a3379ac1dde.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/fa/79/31/fa7931df017cd7dda9a66a3379ac1dde.jpg"
+          }
+        }
+      },
+      "creative_type": "REGULAR",
+      "has_been_promoted": false,
+      "alt_text": "Bandeja espelhada para a bancada do banheiro. Ambiente com a frase: Bancada em ordem.",
+      "is_product": false,
+      "pin_metrics": null,
+      "link": "https://chiquehome.com.br/products/bandeja-para-banheiro-decorativa-espelhada-organizadora-decoracao?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_28&utm_content=pin_25008",
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "is_owner": true,
+      "description": "Uma bandeja espelhada reúne os frascos de uso diário e reflete a luz da bancada. Agrupe os mais altos ao fundo para alcançar os menores com facilidade. Confira na Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Banheiro #Organizacao #Brasil",
+      "is_removable": false,
+      "is_standard": true,
+      "board_id": "930134197981214275",
+      "id": "930134129320875338"
+    }
   }
 ]
