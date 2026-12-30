@@ -43487,5 +43487,60 @@
         "username": "chiquehome"
       }
     }
+  },
+  {
+    "row_id": 25013,
+    "pinterest_id": "930134129320907983",
+    "url": "https://www.pinterest.com/pin/930134129320907983/",
+    "title": "Cesto de vime para frutas na bancada da cozinha",
+    "published_at": "2026-12-30T14:45:08.056Z",
+    "pin": {
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/2f/94/f7/2f94f7ec614036d96da6f57ba6f233f6.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/2f/94/f7/2f94f7ec614036d96da6f57ba6f233f6.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/2f/94/f7/2f94f7ec614036d96da6f57ba6f233f6.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/2f/94/f7/2f94f7ec614036d96da6f57ba6f233f6.jpg"
+          }
+        }
+      },
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "is_product": false,
+      "description": "Transforme as frutas da semana em parte da decoração. O cesto de vime de trama natural deixa as cores das frutas em destaque e combina com uma bancada clara. Confira na Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Cozinha #Organizacao #Brasil",
+      "has_been_promoted": false,
+      "is_owner": true,
+      "link": "https://chiquehome.com.br/products/cesto-de-vime-para-decoracao-organizador-rustico?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_28&utm_content=pin_25013",
+      "created_at": "2026-12-30T14:45:07",
+      "id": "930134129320907983",
+      "board_id": "930134197981214272",
+      "parent_pin_id": null,
+      "creative_type": "REGULAR",
+      "title": "Cesto de vime para frutas na bancada da cozinha",
+      "dominant_color": null,
+      "pin_metrics": null,
+      "is_standard": true,
+      "product_tags": [],
+      "alt_text": "Cesto de vime para frutas na bancada da cozinha. Ambiente com a frase: Cestos na cozinha.",
+      "is_removable": false,
+      "board_section_id": null
+    }
   }
 ]
