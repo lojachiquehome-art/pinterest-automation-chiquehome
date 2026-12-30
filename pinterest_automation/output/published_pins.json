@@ -43597,5 +43597,60 @@
       "board_id": "930134197981214272",
       "is_removable": false
     }
+  },
+  {
+    "row_id": 25015,
+    "pinterest_id": "930134129320908043",
+    "url": "https://www.pinterest.com/pin/930134129320908043/",
+    "title": "Tapetes antiderrapantes para cozinha em preto e cinza",
+    "published_at": "2026-12-30T14:47:09.889Z",
+    "pin": {
+      "alt_text": "Tapetes antiderrapantes para cozinha em preto e cinza. Duas opções em ambientes diferentes, em metades superior e inferior.",
+      "is_removable": false,
+      "created_at": "2026-12-30T14:47:09",
+      "id": "930134129320908043",
+      "description": "Linhas retas em preto ou curvas em cinza? Veja como dois tapetes absorventes e antiderrapantes mudam o desenho do piso em frente à pia. Confira na Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Cozinha #Organizacao #Brasil",
+      "dominant_color": null,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/ad/e4/39/ade43998c2248fdc3b44f3e32032050f.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/ad/e4/39/ade43998c2248fdc3b44f3e32032050f.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/ad/e4/39/ade43998c2248fdc3b44f3e32032050f.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/ad/e4/39/ade43998c2248fdc3b44f3e32032050f.jpg"
+          }
+        }
+      },
+      "is_owner": true,
+      "parent_pin_id": null,
+      "board_id": "930134197981214272",
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "has_been_promoted": false,
+      "link": "https://chiquehome.com.br/collections/cozinha?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_28&utm_content=pin_25015",
+      "is_product": false,
+      "product_tags": [],
+      "pin_metrics": null,
+      "creative_type": "REGULAR",
+      "title": "Tapetes antiderrapantes para cozinha em preto e cinza",
+      "is_standard": true,
+      "board_section_id": null
+    }
   }
 ]
