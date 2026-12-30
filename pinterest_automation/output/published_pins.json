@@ -43377,5 +43377,60 @@
       "link": "https://chiquehome.com.br/collections/banheiro?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_28&utm_content=pin_25010",
       "alt_text": "Porta-escovas de dentes com tampa para casa e viagem. Duas opções em ambientes diferentes, em metades superior e inferior."
     }
+  },
+  {
+    "row_id": 25011,
+    "pinterest_id": "930134129320907888",
+    "url": "https://www.pinterest.com/pin/930134129320907888/",
+    "title": "Escorredor de talheres para a bancada da cozinha",
+    "published_at": "2026-12-30T14:43:05.610Z",
+    "pin": {
+      "is_removable": false,
+      "is_product": false,
+      "link": "https://chiquehome.com.br/products/escorredor-de-talheres-organizador-de-cozinha-decoracao?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_28&utm_content=pin_25011",
+      "parent_pin_id": null,
+      "board_id": "930134197981214272",
+      "alt_text": "Escorredor de talheres para a bancada da cozinha. Fotografia oficial da Chique Home.",
+      "id": "930134129320907888",
+      "created_at": "2026-12-30T14:43:05",
+      "board_section_id": null,
+      "description": "Separe garfos, facas e colheres nos compartimentos do escorredor de talheres. Ao lado da pia, ele deixa a área de preparo livre e facilita a hora de guardar tudo. Confira na Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Cozinha #Organizacao #Brasil",
+      "is_owner": true,
+      "product_tags": [],
+      "has_been_promoted": false,
+      "title": "Escorredor de talheres para a bancada da cozinha",
+      "is_standard": true,
+      "dominant_color": null,
+      "creative_type": "REGULAR",
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/ac/df/11/acdf11ee328f056e578676f6b11e2488.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/ac/df/11/acdf11ee328f056e578676f6b11e2488.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/ac/df/11/acdf11ee328f056e578676f6b11e2488.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/ac/df/11/acdf11ee328f056e578676f6b11e2488.jpg"
+          }
+        }
+      },
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "pin_metrics": null
+    }
   }
 ]
