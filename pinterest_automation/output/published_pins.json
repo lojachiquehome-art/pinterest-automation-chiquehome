@@ -43652,5 +43652,60 @@
       "is_standard": true,
       "board_section_id": null
     }
+  },
+  {
+    "row_id": 25016,
+    "pinterest_id": "930134129320941746",
+    "url": "https://www.pinterest.com/pin/930134129320941746/",
+    "title": "Lustre pendente dourado de LED para a sala de jantar",
+    "published_at": "2026-12-31T14:54:28.355Z",
+    "pin": {
+      "is_removable": false,
+      "product_tags": [],
+      "is_product": false,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/29/bd/71/29bd714f499020da6d9e15003d269c93.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/29/bd/71/29bd714f499020da6d9e15003d269c93.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/29/bd/71/29bd714f499020da6d9e15003d269c93.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/29/bd/71/29bd714f499020da6d9e15003d269c93.jpg"
+          }
+        }
+      },
+      "id": "930134129320941746",
+      "creative_type": "REGULAR",
+      "link": "https://chiquehome.com.br/products/lustre-pendente-para-sala-de-jantar-cozinha-moderno-led-dourado?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_28&utm_content=pin_25016",
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "pin_metrics": null,
+      "board_section_id": null,
+      "board_id": "930134197981214278",
+      "has_been_promoted": false,
+      "parent_pin_id": null,
+      "is_owner": true,
+      "title": "Lustre pendente dourado de LED para a sala de jantar",
+      "description": "Para a ceia da virada, alinhe o pendente dourado ao centro da mesa. O desenho comprido acompanha o tampo e deixa a vista livre entre os convidados. Confira na Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Iluminacao #Decoracao #Brasil",
+      "dominant_color": null,
+      "is_standard": true,
+      "created_at": "2026-12-31T14:54:28",
+      "alt_text": "Lustre pendente dourado de LED para a sala de jantar. Foto Shopify com cenário estendido."
+    }
   }
 ]
