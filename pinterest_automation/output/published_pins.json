@@ -43762,5 +43762,60 @@
       "created_at": "2026-12-31T14:55:29",
       "alt_text": "Par de arandelas redondas de LED para a parede. Produto em novo ambiente."
     }
+  },
+  {
+    "row_id": 25018,
+    "pinterest_id": "930134129320941798",
+    "url": "https://www.pinterest.com/pin/930134129320941798/",
+    "title": "Luminária de mesa em espiral para uma sala acolhedora",
+    "published_at": "2026-12-31T14:56:30.283Z",
+    "pin": {
+      "title": "Luminária de mesa em espiral para uma sala acolhedora",
+      "parent_pin_id": null,
+      "dominant_color": null,
+      "has_been_promoted": false,
+      "alt_text": "Luminária de mesa em espiral para uma sala acolhedora. Ambiente com a frase: Uma luz acolhedora.",
+      "description": "A luz acompanha a curva desta luminária de mesa em espiral. Use a peça sobre uma mesa lateral para iluminar o canto da sala enquanto recebe os amigos. Confira na Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #Iluminacao #Decoracao #Brasil",
+      "board_id": "930134197981214278",
+      "is_owner": true,
+      "link": "https://chiquehome.com.br/products/luminaria-de-mesa-led-para-quarto-sala-espiral-decoracao?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_28&utm_content=pin_25018",
+      "is_standard": true,
+      "creative_type": "REGULAR",
+      "board_section_id": null,
+      "pin_metrics": null,
+      "product_tags": [],
+      "is_product": false,
+      "is_removable": false,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "created_at": "2026-12-31T14:56:29",
+      "id": "930134129320941798",
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/c2/76/ef/c276ef0ade6886d7cbf142b0b6bc802e.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/c2/76/ef/c276ef0ade6886d7cbf142b0b6bc802e.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/c2/76/ef/c276ef0ade6886d7cbf142b0b6bc802e.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/c2/76/ef/c276ef0ade6886d7cbf142b0b6bc802e.jpg"
+          }
+        }
+      }
+    }
   }
 ]
