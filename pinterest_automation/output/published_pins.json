@@ -44422,5 +44422,60 @@
       "has_been_promoted": false,
       "board_section_id": null
     }
+  },
+  {
+    "row_id": 25030,
+    "pinterest_id": "930134129321006004",
+    "url": "https://www.pinterest.com/pin/930134129321006004/",
+    "title": "Quadros de folhas com molduras brancas ou pretas",
+    "published_at": "2027-01-02T14:08:24.977Z",
+    "pin": {
+      "id": "930134129321006004",
+      "parent_pin_id": null,
+      "link": "https://chiquehome.com.br/collections/quadros-decorativos?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_28&utm_content=pin_25030",
+      "pin_metrics": null,
+      "dominant_color": null,
+      "board_id": "930134197981214277",
+      "title": "Quadros de folhas com molduras brancas ou pretas",
+      "is_owner": true,
+      "creative_type": "REGULAR",
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/50/6e/90/506e909d3130ebbe24d506a99669625b.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/50/6e/90/506e909d3130ebbe24d506a99669625b.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/50/6e/90/506e909d3130ebbe24d506a99669625b.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/50/6e/90/506e909d3130ebbe24d506a99669625b.jpg"
+          }
+        }
+      },
+      "product_tags": [],
+      "board_section_id": null,
+      "description": "Veja como a moldura muda a leitura das folhas em tons de rosa e ocre. A branca se mistura à parede clara, enquanto a preta cria um contorno mais marcado. Confira na Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #QuadrosDecorativos #Decoracao #Brasil",
+      "is_standard": true,
+      "is_product": false,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "created_at": "2027-01-02T14:08:24",
+      "has_been_promoted": false,
+      "is_removable": false,
+      "alt_text": "Quadros de folhas com molduras brancas ou pretas. Duas opções em ambientes diferentes, em metades superior e inferior."
+    }
   }
 ]
