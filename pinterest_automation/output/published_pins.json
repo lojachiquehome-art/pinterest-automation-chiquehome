@@ -44367,5 +44367,60 @@
       "product_tags": [],
       "board_section_id": null
     }
+  },
+  {
+    "row_id": 25029,
+    "pinterest_id": "930134129321005978",
+    "url": "https://www.pinterest.com/pin/930134129321005978/",
+    "title": "Três quadros decorativos terracota com moldura preta",
+    "published_at": "2027-01-02T14:07:24.072Z",
+    "pin": {
+      "alt_text": "Três quadros decorativos terracota com moldura preta. Foto Shopify com cenário estendido.",
+      "is_owner": true,
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "board_id": "930134197981214277",
+      "description": "A moldura preta define o contorno das três gravuras em tons terrosos. Centralize o conjunto pelo meio do sofá ou do aparador para equilibrar a parede. Confira na Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #QuadrosDecorativos #Decoracao #Brasil",
+      "dominant_color": null,
+      "product_tags": [],
+      "creative_type": "REGULAR",
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/2c/07/36/2c0736addc5aff4fef2471e857159e94.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/2c/07/36/2c0736addc5aff4fef2471e857159e94.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/2c/07/36/2c0736addc5aff4fef2471e857159e94.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/2c/07/36/2c0736addc5aff4fef2471e857159e94.jpg"
+          }
+        }
+      },
+      "is_removable": false,
+      "link": "https://chiquehome.com.br/products/kit-3-quadros-decorativos-para-sala-cozinha-terracota-preto?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_28&utm_content=pin_25029",
+      "is_standard": true,
+      "created_at": "2027-01-02T14:07:23",
+      "title": "Três quadros decorativos terracota com moldura preta",
+      "is_product": false,
+      "id": "930134129321005978",
+      "pin_metrics": null,
+      "parent_pin_id": null,
+      "has_been_promoted": false,
+      "board_section_id": null
+    }
   }
 ]
