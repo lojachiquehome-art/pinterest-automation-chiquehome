@@ -44312,5 +44312,60 @@
       },
       "product_tags": []
     }
+  },
+  {
+    "row_id": 25028,
+    "pinterest_id": "930134129321005966",
+    "url": "https://www.pinterest.com/pin/930134129321005966/",
+    "title": "Trio de quadros em terracota com molduras em tom de carvalho",
+    "published_at": "2027-01-02T14:06:23.284Z",
+    "pin": {
+      "pin_metrics": null,
+      "creative_type": "REGULAR",
+      "board_id": "930134197981214277",
+      "id": "930134129321005966",
+      "dominant_color": null,
+      "title": "Trio de quadros em terracota com molduras em tom de carvalho",
+      "is_product": false,
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/2d/61/bd/2d61bd0bac3085700d5e0ae8a8d55e7e.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/2d/61/bd/2d61bd0bac3085700d5e0ae8a8d55e7e.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/2d/61/bd/2d61bd0bac3085700d5e0ae8a8d55e7e.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/2d/61/bd/2d61bd0bac3085700d5e0ae8a8d55e7e.jpg"
+          }
+        }
+      },
+      "parent_pin_id": null,
+      "alt_text": "Trio de quadros em terracota com molduras em tom de carvalho. Ambiente com a frase: Paredes com cor.",
+      "has_been_promoted": false,
+      "is_removable": false,
+      "description": "Escolha uma das cores do trio de quadros para repetir nas almofadas. O terracota, o verde e as molduras em tom de carvalho aproximam a arte dos móveis de madeira. Confira na Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #QuadrosDecorativos #Decoracao #Brasil",
+      "created_at": "2027-01-02T14:06:23",
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "is_owner": true,
+      "link": "https://chiquehome.com.br/products/kit-3-quadros-decorativos-para-sala-cozinha-terracota-carvalho?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_28&utm_content=pin_25028",
+      "is_standard": true,
+      "product_tags": [],
+      "board_section_id": null
+    }
   }
 ]
