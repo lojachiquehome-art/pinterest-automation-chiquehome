@@ -44257,5 +44257,60 @@
       "creative_type": "REGULAR",
       "dominant_color": null
     }
+  },
+  {
+    "row_id": 25027,
+    "pinterest_id": "930134129321005946",
+    "url": "https://www.pinterest.com/pin/930134129321005946/",
+    "title": "Dupla de quadros de folhas douradas para a sala",
+    "published_at": "2027-01-02T14:05:22.483Z",
+    "pin": {
+      "title": "Dupla de quadros de folhas douradas para a sala",
+      "is_removable": false,
+      "has_been_promoted": false,
+      "is_product": false,
+      "alt_text": "Dupla de quadros de folhas douradas para a sala. Produto em novo ambiente.",
+      "is_owner": true,
+      "board_id": "930134197981214277",
+      "board_owner": {
+        "username": "chiquehome"
+      },
+      "created_at": "2027-01-02T14:05:22",
+      "link": "https://chiquehome.com.br/products/kit-2-quadros-decorativos-para-sala-cozinha-folhas-douradas-branco?utm_source=pinterest&utm_medium=organic_pin&utm_campaign=pinterest_2026_12_28&utm_content=pin_25027",
+      "is_standard": true,
+      "board_section_id": null,
+      "pin_metrics": null,
+      "description": "Dois quadros de folhas douradas dão ritmo à parede sobre o sofá. O fundo claro das gravuras destaca as linhas da folhagem e combina com tecidos naturais. Confira na Chique Home. Use o cupom PINTEREST10 e ganhe 10% de desconto. Enviamos para todo o Brasil. 🇧🇷 Clique em “Acessar o site” para conferir os detalhes. #QuadrosDecorativos #Decoracao #Brasil",
+      "parent_pin_id": null,
+      "dominant_color": null,
+      "id": "930134129321005946",
+      "creative_type": "REGULAR",
+      "media": {
+        "media_type": "image",
+        "images": {
+          "150x150": {
+            "width": 150,
+            "height": 150,
+            "url": "https://i.pinimg.com/150x150/70/a0/f4/70a0f4624d13fd293887d19207c84717.jpg"
+          },
+          "400x300": {
+            "width": 400,
+            "height": 300,
+            "url": "https://i.pinimg.com/400x300/70/a0/f4/70a0f4624d13fd293887d19207c84717.jpg"
+          },
+          "600x": {
+            "width": 564,
+            "height": 846,
+            "url": "https://i.pinimg.com/564x/70/a0/f4/70a0f4624d13fd293887d19207c84717.jpg"
+          },
+          "1200x": {
+            "width": 1000,
+            "height": 1500,
+            "url": "https://i.pinimg.com/1200x/70/a0/f4/70a0f4624d13fd293887d19207c84717.jpg"
+          }
+        }
+      },
+      "product_tags": []
+    }
   }
 ]
